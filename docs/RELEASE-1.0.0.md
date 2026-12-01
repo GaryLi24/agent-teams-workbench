@@ -17,8 +17,9 @@
 - 运行依赖审计：两版均为零条已知漏洞；Codex 更新传递依赖及 Zod 4.6.7 后通过类型、构建及全部测试。
 - 安装包：Codex ZIP 无历史 docs 图片或提取脚本；DSH TGZ 22 文件完整，解包后 index/context 实际导入通过。
 
-## 尚未验证或未完成
+## 验证边界与发布记录
 
 - 真实 Codex／DSH 客户端加载、流式对话、审批、队列、模型整理效果，以及 Windows 实机。
-- GitHub 公开仓库、Release 及 DSH 社区提交：待维护者完成 GitHub 登录后执行与回读。
+- 源码仓库：https://github.com/GaryLi24/agent-teams-workbench
+- 安装包与校验文件以 [v1.0.0 Release](https://github.com/GaryLi24/agent-teams-workbench/releases/tag/v1.0.0) 的实际附件为准；社区分享以对应帖子为准。
 - 公众号文章仍为待审草稿，未群发。
