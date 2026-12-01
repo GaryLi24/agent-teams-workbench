@@ -106,6 +106,7 @@ function Preview() {
   const [scenario, setScenario] = useState<string>(initialScene)
   const scenarioRef = useRef(scenario); scenarioRef.current = scenario
   const [demoRun, setDemoRun] = useState(0)
+  const [capture, setCapture] = useState(previewParams.get('capture') === '1')
   const [dark, setDark] = useState(true)
   const [daylightHour, setDaylightHour] = useState<number | undefined>(previewParams.has('hour') ? Number(previewParams.get('hour')) : undefined)
   const serial = useRef(3)
@@ -178,7 +179,7 @@ function Preview() {
     ][(id - 4) % 3]!
     setView(state => ({ ...state, messages: [...state.messages, { ...baseline.messages[0]!, ...packet, id: `m${id}`, sentAt: Date.now(), content: [{ type: 'text', text: packet.text }] }] }))
   }
-  return <main ref={surface} className="preview" data-ds-dark-theme={dark ? 'true' : undefined}>
+  return <main ref={surface} className="preview" data-capture={capture || undefined} data-ds-dark-theme={dark ? 'true' : undefined}>
     <div className="preview-body">
       <OfficeLeisurePreview.Provider value={previewLeisure}><OfficeCatPreview.Provider value={sceneParam === 'cat'}><OfficeDaylightPreview.Provider value={daylightHour}><TeamAction key={demoRun} {...actions} sessionId={'lead' as TeamActionProps['sessionId']} useTabInfo={(() => ({ tab: { visible: true } })) as TeamActionProps['useTabInfo']}
         useSessionStatus={selector => selector(live!)} load={load} loadBrief={loadBrief} subscribeView={subscribeView} t={t} /></OfficeDaylightPreview.Provider></OfficeCatPreview.Provider></OfficeLeisurePreview.Provider>
@@ -197,6 +198,7 @@ function Preview() {
           <Button size="sm" variant="primary" disabled={view.members.length === 0 || baseline.members.every(member => view.members.some(present => present.id === member.id))} onClick={recruit}>新增成员</Button>
           <Button size="sm" variant="outline" onClick={() => setDark(value => !value)}>{dark ? '浅色主题' : '深色主题'}</Button>
           <Button size="sm" variant="outline" disabled={!view.members.some(member => member.name === 'developer')} onClick={emit}>演示消息</Button>
+          <Button size="sm" variant="outline" onClick={() => setCapture(true)}>隐藏预览控件</Button>
         </footer>
       </div>
     </details>

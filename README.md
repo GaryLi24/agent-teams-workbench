@@ -124,7 +124,7 @@ node plugins/dsh-agent-teams/previews/build-office.mjs
 node demos/serve.mjs
 ```
 
-访问 `http://127.0.0.1:4188/codex/` 与 `http://127.0.0.1:4188/dsh/index.html`。演示只绑定本机回环地址，使用合成数据，不连接真实会话。光照预览不会改系统时钟。
+访问 `http://127.0.0.1:4188/codex/` 与 `http://127.0.0.1:4188/dsh/index.html`。演示只绑定本机回环地址，使用合成数据，不连接真实会话。光照预览不会改系统时钟。拍摄 DSH 素材时，可在地址中加 `capture=1` 隐藏辅助控件，或在预览设置中点击“隐藏预览控件”。
 
 ## 隐私、许可与反馈
 

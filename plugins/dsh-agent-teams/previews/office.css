@@ -28,7 +28,7 @@ button:focus-visible { outline: 2px solid #d6b785; outline-offset: 2px; }
 .preview-tools button[aria-pressed='true'] { color: var(--team-on-tab); }
 .preview-times { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 12px; margin-top: 12px; border-top: 1px solid #51583e; }
 .preview-control-panel { max-height: calc(100vh - 140px); overflow-y: auto; }
-.preview-control-panel > footer { display: flex; justify-content: space-between; gap: 8px; margin-top: 12px; padding-top: 12px; border-top: 1px solid #51583e; }
+.preview-control-panel > footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; margin-top: 12px; padding-top: 12px; border-top: 1px solid #51583e; }
 .preview-inspector { position: absolute; inset: 0 0 0 auto; width: 390px; padding: 20px; background: var(--dsw-alias-bg-base); border-left: 1px solid var(--dsw-alias-border-l1); font-size: 14px; line-height: 1.6; }
 .preview-inspector header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px; }
 .preview-inspector header button { border: 0; background: transparent; padding: 4px 8px; font-size: 24px; }
@@ -49,3 +49,6 @@ button:focus-visible { outline: 2px solid #d6b785; outline-offset: 2px; }
 .demo-official-composer { flex: none; min-width: 0; --dsh-composer-side-clearance: 12px; --dsh-composer-card-max-width: 100%; --dsh-composer-text-max-height: 120px; }
 .demo-official-composer [data-composer-dock] { font-size: 12px; color: var(--team-muted); }
 .demo-readonly { padding: 12px; font-size: 12px; color: var(--team-muted); }
+
+/* 拍摄时只呈现插件工作台，辅助控件留在普通预览模式。 */
+.preview[data-capture] .preview-controls { display: none; }
