@@ -4,6 +4,8 @@
 
 作者：**garyli24** · 两版插件：**1.0.0** · 原创代码与素材：**MIT**
 
+[下载 1.0.0 安装包](https://github.com/GaryLi24/agent-teams-workbench/releases/tag/v1.0.0) · [DSH 官方社区介绍](https://github.com/deepseek-ai/deepseek-harness/discussions/14692)
+
 ![Codex 办公室：本地模拟演示](docs/media/codex-states.jpg)
 
 [观看 20 秒本地模拟演示](docs/media/agent-teams-20s.mp4)

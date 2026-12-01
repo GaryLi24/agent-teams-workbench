@@ -19,7 +19,9 @@
 
 ## 验证边界与发布记录
 
-- 真实 Codex／DSH 客户端加载、流式对话、审批、队列、模型整理效果，以及 Windows 实机。
+- 尚未验证：真实 Codex／DSH 客户端加载、流式对话、审批、队列、模型整理效果，以及 Windows 实机。
 - 源码仓库：https://github.com/GaryLi24/agent-teams-workbench
-- 安装包与校验文件以 [v1.0.0 Release](https://github.com/GaryLi24/agent-teams-workbench/releases/tag/v1.0.0) 的实际附件为准；社区分享以对应帖子为准。
+- 2026-12-01 发布 [v1.0.0 Release](https://github.com/GaryLi24/agent-teams-workbench/releases/tag/v1.0.0)，附 Codex ZIP、DSH TGZ 与 SHA256SUMS。匿名 API 确认仓库公开、Release 非草稿，附件摘要与本地一致。
+- 已添加 dsh-plugin topic，并发布 [DSH 官方社区插件介绍](https://github.com/deepseek-ai/deepseek-harness/discussions/14692)；这是社区分享，不代表官方认证。
+- 已启用私密漏洞报告；Secret Protection 与 Push protection 为启用状态。
 - 公众号文章仍为待审草稿，未群发。
