@@ -1,0 +1,15 @@
+{
+  "role": "user",
+  "content": [
+    {
+      "type": "text",
+      "text": "请执行以下任务安排。团队 ID：preview-root\n「重建计划看板的信息层级与任务列表」 请求 ID：856af0fd-ad59-42c1-9746-b49c7fa7adb1\n请读取 get_team_snapshot 中这些请求的完整要求，按请求办理并登记回执；转交先完成原负责人交接。"
+    }
+  ],
+  "_meta": {
+    "openai/message": {
+      "target": "active",
+      "send": true
+    }
+  }
+}

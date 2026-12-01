@@ -1,0 +1,379 @@
+/* 只在工作台内映射官方语义 token，官方输入、队列、菜单与审批组件继续负责交互。 */
+.workbench[data-team-panel], .palette {
+  color-scheme: light;
+  color: var(--team-ink);
+  --team-base: #e3e3d4;
+  --team-surface: #d4dcc3;
+  --team-panel-fill: linear-gradient(118deg, #e1e6cf, #d1d8bd 62%, #bfcaaa);
+  --team-input-fill: linear-gradient(120deg, #edf0df, #e1e6ce);
+  --team-float-shadow: 3px 8px 18px #29321e38;
+  --team-raised: #d9dcc8;
+  --team-recess: #d5d9c6;
+  --team-line: #bcc3a9;
+  --team-edge: #a7af94;
+  --team-ink: #293426;
+  --team-secondary: #47513f;
+  --team-muted: #4a5442;
+  --team-accent: #64764a;
+  --team-tab: #b6c09a;
+  --team-on-tab: #263020;
+  --team-sage: #506c44;
+  --team-warning: #855c2c;
+  --team-idle: #6b7066;
+  --team-shadow: #3c482e;
+  --team-control: #d1d7b9;
+  --team-wood: #c6ad79;
+  --team-wood-ink: #302d20;
+  --dsw-alias-bg-base: var(--team-surface);
+  --dsw-alias-bg-layer-1: var(--team-base);
+  --dsw-alias-bg-layer-2: var(--team-raised);
+  --dsw-alias-fill-l1: var(--team-base);
+  --dsw-alias-fill-l2: var(--team-raised);
+  --dsw-alias-label-primary: var(--team-ink);
+  --dsw-alias-label-secondary: var(--team-secondary);
+  --dsw-alias-label-tertiary: var(--team-muted);
+  --dsw-alias-label-quaternary: var(--team-muted);
+  --dsw-alias-label-caption: var(--team-muted);
+  --dsw-alias-label-dimmed: var(--team-muted);
+  --dsw-alias-border-l1: var(--team-line);
+  --dsw-alias-border-l2: var(--team-edge);
+  --dsw-alias-border-l3: var(--team-edge);
+  --dsw-alias-border-l4: var(--team-edge);
+  --dsw-alias-brand-primary: var(--team-accent);
+  --dsw-alias-interactive-bg-hover: var(--team-raised);
+  --dsw-alias-interactive-bg-active: var(--team-recess);
+  --dsw-alias-button-primary-fill: var(--team-tab);
+  --dsw-alias-button-primary-hover: color-mix(in srgb, var(--team-tab) 85%, var(--team-ink));
+  --dsw-alias-label-primary-foreground: var(--team-on-tab);
+  --dsw-alias-state-business-primary: var(--team-sage);
+  --dsw-alias-state-warning-primary: var(--team-warning);
+  --dsw-alias-state-warn-primary: var(--team-warning);
+  --dsw-alias-state-success-primary: var(--team-sage);
+  --dsw-alias-state-idle-primary: var(--team-idle);
+  --dsw-radius-sm: 4px;
+  --dsw-radius-md: 5px;
+  --dsw-radius-lg: 6px;
+  --dsw-radius-panel: 6px;
+  --dsw-specific-input-major: var(--team-input-fill);
+  --dsw-specific-selector: var(--team-control);
+  --dsw-specific-bubble: color-mix(in srgb, var(--team-control) 60%, transparent);
+  --dsw-menu-surface-fill: var(--team-panel-fill);
+  --dsw-menu-backdrop-filter: none;
+  --dsh-scrollbar-thumb: var(--team-edge);
+  --dsh-scrollbar-thumb-hover: var(--team-muted);
+}
+.workbench[data-team-panel] {
+  grid-template-rows: 66px 44px minmax(0, 1fr);
+  background: var(--team-base);
+  color: var(--team-ink);
+  font: 400 13px/1.5 -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+:global(body[data-ds-dark-theme]) .workbench[data-team-panel], :global(body[data-ds-dark-theme]) .palette {
+  color-scheme: dark;
+  --team-base: #303c2b;
+  --team-surface: #3b4833;
+  --team-panel-fill: linear-gradient(118deg, #59674a, #46533b 62%, #39462f);
+  --team-input-fill: linear-gradient(120deg, #647154, #536146);
+  --team-float-shadow: 3px 8px 18px #14200e70;
+  --team-raised: #4b5a40;
+  --team-recess: #2d3927;
+  --team-line: #49513f;
+  --team-edge: #60694f;
+  --team-ink: #ece9d6;
+  --team-secondary: #e2e8d2;
+  --team-muted: #dde3cf;
+  --team-accent: #d0bc84;
+  --team-tab: #c2af78;
+  --team-on-tab: #292d20;
+  --team-sage: #a4bf8b;
+  --team-warning: #e0bb7c;
+  --team-idle: #82877c;
+  --team-shadow: #192214;
+  --team-control: #4d5d40;
+}
+.brand { width: 36px; height: 36px; flex: none; }
+.workbench > header { background: var(--team-surface); border-bottom: 1px solid var(--team-line); padding: 0 18px; }
+.workbench > header > div:first-of-type { display: block; }
+.workbench > header strong { font-weight: 600; }
+.goal { display: flex; gap: 8px; align-items: baseline; min-width: 0; margin-top: 3px; font-size: 12px; }
+.goal > span { flex: none; color: var(--team-muted); }
+.goal > strong { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-weight: 400 !important; color: var(--team-secondary); }
+.workbench > nav { gap: 6px; padding: 5px 18px; border-bottom: 1px solid var(--team-line); background: var(--team-surface); }
+.workbench > nav button { min-width: 76px; border-radius: 4px; font-size: 13px; letter-spacing: .03em; color: var(--team-secondary); }
+.workbench > nav button[aria-selected='true'] { background: var(--team-tab); color: var(--team-on-tab); box-shadow: none; }
+.workbench > nav button span { border-radius: 3px; background: #0001; color: inherit; font-variant-numeric: tabular-nums; }
+.body { min-height: 0; min-width: 0; }
+.viewport { container-type: inline-size; position: relative; min-height: 0; min-width: 0; overflow: hidden; display: grid; grid-template-rows: minmax(0, 1fr); }
+.viewport > main { min-height: 0; min-width: 0; }
+.contextPanel { position: absolute; inset: 0 0 0 auto; width: min(470px, 100%); max-height: none; z-index: 5; border-left: 1px solid var(--team-edge); background: var(--team-surface); box-shadow: -8px 0 20px #0002; }
+.messageMode { height: 100%; min-height: 0; }
+.messageMode[hidden] { display: none; }
+.dock { display: flex; flex-direction: column; min-width: 0; min-height: 0; overflow: hidden; border-left: 1px solid var(--team-edge); background: var(--team-surface); }
+.dockToolbar { display: flex; align-items: center; gap: 6px; min-height: 32px; padding: 2px 14px 2px 8px; flex: none; cursor: grab; touch-action: none; user-select: none; }
+.dockHeaderMain { display: flex; align-items: center; gap: 2px; flex: 1; min-width: 0; }
+.dockMember { display: inline-flex; align-items: center; min-width: 0; max-width: 100%; }
+.splitChoice { display: inline-flex; align-items: center; min-width: 0; max-width: 100%; }
+.dockMemberChoice { min-width: 0; max-width: 260px; height: 28px !important; min-height: 28px !important; padding: 0 4px 0 6px !important; gap: 6px !important; border: 0 !important; border-radius: 4px !important; background: transparent !important; color: var(--team-ink) !important; box-shadow: none !important; font-weight: 600 !important; white-space: nowrap; cursor: pointer; }
+.dockMemberChoice:hover:not(:disabled) { background: transparent !important; filter: none !important; }
+.memberName { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--agent-light, var(--team-ink)); }
+:global(body[data-ds-dark-theme]) .memberName { color: var(--agent-dark, var(--team-ink)); }
+.dockMemberChoice:focus-visible { outline: 2px solid var(--team-accent); outline-offset: -2px; }
+.splitChoiceTrigger { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; min-height: 28px; flex: none; padding: 0 !important; border: 0; border-radius: 4px; background: transparent; color: var(--team-secondary); cursor: pointer; }
+.splitChoiceTrigger:hover:not(:disabled) { background: var(--team-raised); color: var(--team-ink); }
+.splitChoiceTrigger:focus-visible { outline: 2px solid var(--team-accent); outline-offset: 2px; }
+.dockBackLead { flex: none; min-height: 28px !important; padding: 0 7px !important; border: 0 !important; border-radius: 4px !important; background: transparent !important; color: var(--team-secondary) !important; box-shadow: none !important; font-size: 12px !important; }
+.dockBackLead:hover:not(:disabled) { background: var(--team-raised) !important; color: var(--team-ink) !important; filter: none !important; }
+.iconButton { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; flex: none; padding: 0; border: 0; border-radius: 4px; color: var(--team-secondary); background: transparent; cursor: pointer; }
+.iconButton:hover { background: var(--team-raised); color: var(--team-ink); }
+.portrait { width: 38px; height: 38px; flex: none; }
+.choiceAvatar { width: 20px; height: 20px; flex: none; }
+.memberIdentity { display: inline-flex; align-items: center; gap: 6px; flex: none; }
+/* 当前成员和菜单使用同一状态席位，转圈替换圆点，不再叠加到头像上。 */
+.memberStatus { display: inline-grid; place-items: center; width: 14px; height: 14px; flex: none; }
+.memberStatus > * { filter: brightness(1.4) drop-shadow(0 0 .75px currentColor); }
+.memberStatus > [data-state='ongoing'] { color: var(--team-sage); }
+.dockContext { flex: none; min-width: 0; padding: 2px 14px 6px; border-bottom: 1px solid color-mix(in srgb, var(--team-line) 60%, transparent); }
+.dockIdentity { display: flex; align-items: center; gap: 10px; padding: 12px 16px 6px; flex: none; min-width: 0; }
+.dockIdentity > div { min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+.dockIdentity strong { font-size: 14px; font-weight: 600; overflow-wrap: anywhere; }
+.dockIdentity span { color: var(--team-muted); font-size: 12px; }
+.dockIdentity [data-state='running'] { color: var(--team-sage); }
+.dockIdentity [data-state='awaiting'], .activityIdentity [data-state='awaiting'] { color: var(--team-warning); }
+.dockIdentity > small { margin-left: auto; max-width: 46%; color: var(--team-muted); font-size: 12px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.memberDescription { margin: 0; padding: 0 0 4px; flex: none; color: var(--team-secondary); font-size: 12px; max-height: 40px; overflow: auto; }
+.dockTasks { margin: 0; padding: 4px 8px; background: var(--team-recess); border-left: 2px solid var(--team-accent); flex: none; max-height: 64px; overflow: auto; }
+.dockTasks > span { font-size: 12px; color: var(--team-muted); }
+.dockTasks > button { display: block; width: 100%; padding: 3px 0; text-align: left; color: var(--team-secondary); background: transparent; border: 0; font: inherit; font-size: 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; cursor: pointer; }
+.dockTasks > button:hover { color: var(--team-ink); text-decoration: underline; text-underline-offset: 3px; }
+.conversationBody { display: flex; flex: 1; min-height: 0; min-width: 0; overflow: hidden; }
+.routing { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex: none; min-height: 30px; padding: 4px 14px; background: var(--team-recess); color: var(--team-muted); font-size: 12px; border-top: 1px solid var(--team-line); }
+.routing > span { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.diagnostic { margin: 8px 16px; color: var(--dsw-alias-state-error-primary); font-size: 12px; overflow-wrap: anywhere; }
+/* 自动解读失败或等待限频时的中性提示，不使用错误色。 */
+.briefNotice { margin: 8px 16px; color: var(--team-muted); font-size: 12px; overflow-wrap: anywhere; }
+.activityPanel { padding: 20px; }
+.activityPanel h2 { margin: 0; font-size: 15px; font-weight: 600; }
+.activityPanel h2 { margin-bottom: 14px; }
+.activityMember { padding: 12px 0; border-bottom: 1px solid var(--team-line); }
+.activityIdentity { display: flex; align-items: center; gap: 8px; border: 0; padding: 0; background: transparent; color: inherit; width: 100%; text-align: left; cursor: pointer; font: inherit; }
+.activityIdentity svg { width: 28px; height: 28px; flex: none; }
+.activityIdentity strong { overflow-wrap: anywhere; }
+.activityIdentity span { margin-left: auto; font-size: 12px; color: var(--team-secondary); }
+.activityTask { display: flex; align-items: baseline; gap: 8px; width: 100%; padding: 8px 0 0 36px; font: inherit; font-size: 13px; line-height: 1.5; color: var(--team-secondary); border: 0; background: transparent; cursor: pointer; text-align: left; }
+.activityTask span { margin-left: auto; }
+.activityTask:hover { color: var(--team-ink); }
+.windowNotice { font-size: 12px; color: var(--team-muted); line-height: 1.6; }
+.workbench .communications { height: auto; overflow: visible; padding: 0 10px 10px; background: transparent; }
+.routeChoice { min-width: 0; max-width: 100%; flex: 1; }
+.routeChoice > span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.routeChoice small { color: var(--team-muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+.routeMenu { max-width: min(380px, calc(100vw - 24px)); }
+.routeOption { display: flex; align-items: baseline; gap: 16px; min-width: 0; white-space: normal; overflow-wrap: anywhere; }
+.routeOption > span { flex: 1; min-width: 0; }
+.routeOption small { flex: none; margin-left: auto; color: var(--team-muted); font-variant-numeric: tabular-nums; }
+.workbench button:disabled { cursor: default; }
+.iconButton:focus-visible, .dockTitle:focus-visible, .activityIdentity:focus-visible, .activityTask:focus-visible, .dockTasks > button:focus-visible { outline: 2px solid var(--team-accent); outline-offset: -2px; }
+@container (max-width: 1080px) {
+  .workbench > header { padding-inline: 12px; gap: 8px; }
+  .brand { width: 30px; height: 30px; }
+}
+@container (max-width: 720px) {
+  .workbench > header .goal { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .workbench *, .workbench *::before, .workbench *::after { scroll-behavior: auto; }
+}
+
+/* 办公室是整个工作台；只有按需打开的场景浮窗与唯一输入席位。 */
+.workbench[data-team-panel] { position: relative; display: block; isolation: isolate; overflow: hidden; background: #252c29; }
+.workbench[data-team-panel] > header { position: absolute; z-index: 12; top: 16px; left: 20px; height: auto; min-height: 38px; max-width: 46%; padding: 0; border: 0; background: transparent; gap: 10px; }
+.workbench[data-team-panel] > header .brand { width: 32px; height: 32px; }
+.workbench[data-team-panel] > header .goal, .workbench[data-team-panel] > header :global([data-team-summary]) { display: none; }
+.workbench[data-team-panel] > header > div:first-of-type > div > span { display: none; }
+.workbench[data-team-panel] > header > div:last-of-type { margin-left: 8px; }
+.workbench[data-team-panel] > nav { position: absolute; z-index: 13; top: 18px; right: 20px; padding: 0; border: 0; background: transparent; }
+.workbench[data-team-panel] > nav button { min-width: 64px; min-height: 32px; }
+
+.workbench[data-team-panel] .body { position: absolute; inset: 0; display: block; }
+.workbench .viewport, .workbench .viewport > main { height: 100%; width: 100%; position: relative; }
+.workbench .fieldDrawer, .workbench .contextPanel { position: absolute; z-index: 16; top: 78px; right: 20px; bottom: 230px; width: min(470px, calc(100% - 40px)); height: auto; max-height: none; overflow: auto; color: var(--team-ink); background: var(--team-surface); }
+.workbench .fieldDrawer[hidden] { display: none; }
+.workbench .fieldDrawer > div[class*='taskWorkspace'] { height: auto; min-height: 0; }
+.drawerToolbar { display: flex; align-items: center; gap: 12px; padding: 10px 14px; position: sticky; top: 0; z-index: 6; background: transparent; border: 0; color: var(--team-ink); }
+.drawerToolbar > strong { flex: 1; font-size: 16px; font-weight: 600; }
+.workbench .drawerToolbar.communicationHeader { gap: 6px; padding: 5px 2px; background: var(--team-panel-fill); }
+.communicationHeader > strong { flex: 1 0 auto; white-space: nowrap; }
+.communicationHeader > .routeChoice { flex: 0 1 auto; }
+.communicationHeader .iconButton { width: 26px; height: 26px; }
+.workbench .dock {
+  --dock-edge: 12px;
+  --dock-top: 64px;
+  position: absolute; z-index: 20;
+  inset: calc(var(--dock-top) + (100% - var(--dock-top) - var(--dock-edge)) * var(--dock-y, 1)) auto auto calc(var(--dock-edge) + (100% - 2 * var(--dock-edge)) * var(--dock-x, .5));
+  transform: translate(calc(-100% * var(--dock-x, .5)), calc(-100% * var(--dock-y, 1)));
+  width: min(var(--dock-width, 660px), calc(100% - 2 * var(--dock-edge)));
+  height: var(--dock-height, min(480px, 62%));
+  max-height: calc(100% - var(--dock-top) - var(--dock-edge));
+}
+.workbench .dock[data-minimized] { inset: auto 24px 68px auto; width: max-content; max-width: calc(100% - 48px); height: 28px; min-height: 28px; transform: none; }
+.dock[data-minimized] .dockToolbar { box-sizing: border-box; height: 28px; min-height: 28px; padding: 0 2px; gap: 0; cursor: pointer; }
+.dock[data-minimized] .dockHeaderMain { gap: 0; flex: 0 1 auto; }
+.dock[data-minimized] .dockMember { max-width: 240px; }
+.dock[data-minimized] .dockMemberChoice:hover:not(:disabled), .dock[data-minimized] .splitChoiceTrigger:hover:not(:disabled) { background: transparent !important; }
+.dock[data-minimized] .iconButton { width: 24px; height: 24px; }
+.dockContent[hidden] { display: none; }
+.dockContent { display: flex; flex-direction: column; min-height: 0; flex: 1; }
+.dock[data-dock-dragging='move'] .dockToolbar { cursor: grabbing; }
+/* 缩放命中带放在浮窗边界外，正文滚动条、工具条与发送按钮均留在边界内。 */
+.workbench .dock { overflow: visible; }
+.dockContent { overflow: hidden; border-radius: 0 0 6px 6px; }
+.dockEdge { position: absolute; z-index: 3; touch-action: none; }
+.dockEdge[data-dock-resize='n'] { top: -4px; left: 8px; right: 8px; height: 4px; cursor: ns-resize; }
+.dockEdge[data-dock-resize='s'] { bottom: -4px; left: 8px; right: 8px; height: 4px; cursor: ns-resize; }
+.dockEdge[data-dock-resize='e'] { top: 8px; bottom: 8px; right: -4px; width: 4px; cursor: ew-resize; }
+.dockEdge[data-dock-resize='w'] { top: 8px; bottom: 8px; left: -4px; width: 4px; cursor: ew-resize; }
+.dockEdge[data-dock-resize='ne'] { top: -4px; right: -4px; width: 8px; height: 8px; cursor: nesw-resize; }
+.dockEdge[data-dock-resize='nw'] { top: -4px; left: -4px; width: 8px; height: 8px; cursor: nwse-resize; }
+.dockEdge[data-dock-resize='se'] { bottom: -4px; right: -4px; width: 8px; height: 8px; cursor: nwse-resize; }
+.dockEdge[data-dock-resize='sw'] { bottom: -4px; left: -4px; width: 8px; height: 8px; cursor: nesw-resize; }
+.dock [data-composer-seat] { box-sizing: border-box; min-height: 0; flex-shrink: 0; border-top: 1px solid color-mix(in srgb, var(--team-line) 55%, transparent); background: var(--team-surface) !important; }
+.dock [data-composer-card] { --dsh-composer-model-text-display: none; --dsh-composer-model-icon-display: block; }
+.readingOverview { padding: 12px 20px 0; }
+.readingOverview h2 { margin: 6px 0; font-size: 18px; }
+.rawRecord { margin: 16px 0 8px; color: var(--team-secondary); font-size: 13px; line-height: 1.7; }
+.rawRecord > summary { cursor: pointer; color: var(--team-muted); }
+.rawRecord h4 { font-size: 14px; font-weight: 500; }
+.workbench .contextPanel > button { background: var(--team-raised); }
+@media (prefers-reduced-motion: no-preference) {
+  .fieldDrawer, .contextPanel, .dock { animation: revealOfficeWindow 140ms ease-out; }
+  @keyframes revealOfficeWindow { from { opacity: .6; } to { opacity: 1; } }
+}
+
+/* 任务与通信浮窗随内容收缩，长记录由浮窗自身纵向滚动，并避让底部输入。 */
+.workbench .fieldDrawer { bottom: auto; max-height: calc(100% - 308px); }
+.workbench .fieldDrawer[data-field-drawer='tasks']:not([hidden]) { display: flex; flex-direction: column; height: min(620px, calc(100% - 186px)); max-height: none; overflow: hidden; }
+.drawerContent { position: relative; display: flex; flex: 1; min-height: 0; overflow: auto; }
+.drawerContent > [data-task-workspace] { position: absolute; inset: 0; min-width: 0; min-height: 0; height: 100%; }
+
+/* 与场景家具共用暖灰绿涂漆材质；大块面受光和悬浮投影表达空间，不做凹槽或双边框。 */
+.workbench .fieldDrawer, .workbench .contextPanel, .workbench .dock, .palette[role='dialog'], .palette[data-menu-material], .materialMenu {
+  border: 0;
+  border-radius: 6px;
+  background: var(--team-panel-fill);
+  box-shadow: var(--team-float-shadow);
+}
+.workbench .dockToolbar, .drawerToolbar {
+  min-height: 44px; background: transparent; border: 0; box-shadow: none; color: var(--team-ink);
+}
+.taskDrawerHeader { flex: none; padding: 3px 14px 6px; }
+.taskDrawerHeader .drawerToolbar { flex-wrap: wrap; gap: 4px 8px; padding: 0; }
+.taskDrawerHeader .drawerToolbar > strong { flex: 1 0 auto; white-space: nowrap; }
+.taskDrawerActions { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 4px 8px; margin-left: auto; }
+.taskDrawerActions > button { flex: none; white-space: nowrap; }
+.taskDrawerHeader > p + p { margin-top: 4px; }
+.dockToolbar .iconButton, .drawerToolbar .iconButton { color: var(--team-secondary); }
+.dockToolbar .iconButton:hover, .drawerToolbar .iconButton:hover { background: #ffffff0a; color: var(--team-ink); }
+.materialButton.materialButton, .workbench[data-team-panel] > nav button {
+  --material-face: var(--team-control);
+  --material-ink: var(--team-ink);
+  border: 0;
+  border-radius: 4px;
+  background: linear-gradient(118deg, color-mix(in srgb, var(--material-face) 82%, #e3debb), var(--material-face) 70%);
+  color: var(--material-ink);
+  box-shadow: 1px 3px 5px #15200c38;
+  font-weight: 500;
+  text-shadow: none;
+  transition: filter 100ms ease, box-shadow 80ms ease;
+}
+.materialButton[data-material='wood'], .materialButton[data-active='true'], .workbench[data-team-panel] > nav button[aria-selected='true'] {
+  --material-face: var(--team-wood);
+  --material-ink: var(--team-wood-ink);
+}
+.materialButton.materialButton:hover:not(:disabled), .workbench[data-team-panel] > nav button:hover { filter: brightness(1.1); }
+.materialButton.materialButton:active:not(:disabled), .workbench[data-team-panel] > nav button:active { box-shadow: 0 1px 3px #15200c28; filter: brightness(.96); }
+.materialButton.materialButton:disabled { opacity: .5; box-shadow: none; }
+.materialButton:focus-visible, .materialInput:focus-within { outline: 2px solid var(--team-accent); outline-offset: 3px; }
+.materialInput.materialInput, .workbench [data-composer-card] {
+  color: var(--team-ink); background: var(--team-input-fill);
+  border: 0; border-radius: 5px; box-shadow: 1px 3px 7px #18220f26;
+}
+/* 保留原生文字区、附件、队列、审批接管、工具栏与自动换行，只改变卡片表面。 */
+.workbench [data-composer-card] {
+  --dsw-elevation-stroke-color: transparent;
+  --dsw-alias-button-info-fill: var(--team-wood);
+  --dsw-alias-button-info-hover: #d5bd8a;
+  --dsw-alias-label-on-color: var(--team-wood-ink);
+}
+/* 会话正文、输入底座与紧邻的官方面板共用一套灰绿表面；分层只靠一条极弱分隔线。 */
+.workbench .dock .dockContent, .workbench .dock .conversationBody { background: var(--team-surface); }
+.workbench [data-gary-team-conversation], .workbench .dock [data-conversation-content] {
+  background: var(--team-surface);
+  --dsw-alias-bg-base: var(--team-surface);
+  --dsw-alias-bg-layer-1: var(--team-surface);
+  --dsw-alias-bg-layer-2: var(--team-surface);
+}
+/* 文本聚焦只显示光标，按钮继续保留自身的键盘焦点，不给整张卡片描框。 */
+.workbench [data-composer-card]:has(:focus-visible) { outline: none; }
+/* 官方触发菜单在卡片上方原位渲染；展开菜单时解除外壳裁切，保留菜单自己的高度与滚动。 */
+.workbench .dock:has([data-trigger-menu]), .workbench .dock:has([data-trigger-menu]) .conversationBody { overflow: visible; }
+.workbench [data-trigger-menu] { background: var(--team-panel-fill); box-shadow: var(--team-float-shadow); --dsw-elevation-stroke-color: transparent; }
+.workbench .dock { --dsh-composer-side-clearance: 12px; --dsh-composer-card-max-width: 100%; }
+.workbench .materialInput { min-height: 32px; }
+.workbench .contextPanel, .palette[role='dialog'] { background: var(--team-panel-fill); }
+.workbench .contextPanel > div { background: transparent; }
+.workbench [data-composer-input] { color: var(--team-ink); }
+.workbench .dock [data-composer-dock] { display: none !important; }
+.workbench .dock [data-composer-seat] { padding: 0 4px 4px !important; --dsh-composer-text-max-height: min(168px, 24vh); }
+/* 界面增强为两种浮动对话共用紧凑输入和设置菜单；停用时仍完整容纳官方 composer。 */
+.workbench .dock [data-composer-card] { border: 0; border-radius: 0; background: transparent; box-shadow: none; --dsh-composer-model-text-display: none; --dsh-composer-model-icon-display: block; }
+/* 官方 TodoPanel 保留投影、折叠及 StateDot，只在嵌入会话内适配表面和阅读密度。 */
+.workbench [data-testid='todo-panel'] {
+  --dsw-specific-menu: color-mix(in srgb, var(--team-surface) 76%, var(--team-recess));
+  --dsw-elevation-panel: none;
+  --dsw-elevation-stroke-color: transparent;
+  --dsw-menu-backdrop-filter: none;
+  --dsh-scrollbar-thumb: var(--team-edge);
+  --dsh-scrollbar-thumb-hover: var(--team-muted);
+  margin-bottom: 6px;
+  border-radius: 4px;
+}
+.workbench [data-testid='todo-panel'] > div { gap: 4px; padding: 6px 12px; }
+.workbench [data-testid='todo-panel'] > div > button { min-height: 28px; gap: 8px; border-radius: 3px; }
+.workbench [data-testid='todo-panel'] > div > button:hover { background: color-mix(in srgb, var(--team-raised) 55%, transparent); }
+.workbench [data-testid='todo-panel'] > div > button:focus-visible { outline: 2px solid var(--team-accent); outline-offset: 2px; }
+.workbench [data-testid='todo-panel'] > div > button > span:nth-child(2) { font-weight: 600; }
+.workbench [data-testid='todo-panel'] > div > button > span:nth-child(3) { font-size: 12px; font-variant-numeric: tabular-nums; }
+.workbench [data-testid='todo-panel'] ul { gap: 0; max-height: min(160px, 22vh); padding-block: 2px; }
+.workbench [data-testid='todo-panel'] li { align-items: flex-start; gap: 8px; padding-block: 2px; line-height: 20px; }
+.workbench [data-testid='todo-panel'] li > [role='img'] { margin-top: 2px; }
+.workbench [data-testid='todo-panel'] li > span:last-child { white-space: normal; overflow: visible; overflow-wrap: anywhere; }
+.workbench [data-testid='todo-panel'] li[data-status='completed'] { color: var(--team-muted); }
+.workbench [data-testid='todo-panel'] li[data-status='in_progress'] { color: var(--team-ink); font-weight: 500; }
+.workbench .dockTasks { border: 0; background: #0000000c; box-shadow: none; }
+.materialMenu { padding: 6px; }
+@media (prefers-reduced-motion: reduce) {
+  .materialButton.materialButton, .workbench[data-team-panel] > nav button { transition: none; }
+  /* 官方 spinner 已在自身样式里降级；这里再限定本工作台的加载节点，避免动效扩散。 */
+  .memberStatus [data-state='ongoing'], .memberStatus [data-state='ongoing'] * { animation: none !important; }
+}
+
+
+
+/* 窄浮层始终在列表和详情之间切换，列表保留挂载及自身滚动位置。 */
+.workbench .fieldDrawer .taskDrawerHeader { flex: none; }
+.workbench .fieldDrawer .drawerContent:has(> [data-detail]) { overflow: hidden; }
+.workbench .contextPanel { overflow-x: hidden; }
+
+.workbench .contextPanel:has([data-member-inspector]) { bottom: auto; max-height: calc(100% - 186px); }
+
+.communicationHeader { flex-wrap: wrap; }
+.workbench [data-task-communications][data-embedded] { margin: 4px 14px 14px; padding: 6px 0 0; }
+.workbench [data-task-communications][data-embedded] .communicationHeader { position: static; }
+
+/* 统一任务阅读窗：宽度用于正文与状态，不让 min-content 撑破办公室。 */
+.workbench .fieldDrawer[data-field-drawer='tasks'] { width: min(620px, calc(100% - 40px)); min-width: 0; }
+.workbench .fieldDrawer[data-field-drawer='tasks'] .drawerContent { min-width: 0; overflow: hidden; }
+.workbench .fieldDrawer[data-field-drawer='tasks'] .drawerContent > * { width: 100%; min-width: 0; }
+/* 办公室画布固定为深色；悬在场景上的文字保持可读，不随浅色面板变成深字。 */
+.workbench[data-team-panel] > header { color: #ece9d6; }
+.workbench[data-team-panel] > header button[data-team-refresh] { color: #ece9d6; }

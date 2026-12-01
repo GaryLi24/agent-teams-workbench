@@ -1,0 +1,30 @@
+{
+  "version": "0.1.35",
+  "scope": "本地隔离宿主；不是实际Codex客户端",
+  "layout": {
+    "sender": "姓名",
+    "direction": "ArrowRight 14px",
+    "recipient": "Character 20px, 22px hit area",
+    "lead": "right",
+    "member": "left"
+  },
+  "mouseReference": {
+    "target": "01a1393e-4b0d-7682-99fc-51ef7ed1ee5e",
+    "draft": "原有草稿 @agent:01a1393e-4b0d-7682-99fc-51ef7ed1ee5e ",
+    "selectedTab": "通讯",
+    "targetOption": "active",
+    "send": false
+  },
+  "keyboardReference": "Tab聚焦显示发送给Bohr及引用提示，Enter追加同一准确引用并保留通讯页",
+  "filter": "Bohr筛选仅显示该发送者；清除后全部成员",
+  "console": "历史MutationObserver.observe参数非Node异常一条，来源未定位；本轮交互可用",
+  "nativeCodexAcceptance": "pending",
+  "alignment": {
+    "before": "baseline; 姓名中心低2.5px",
+    "after": "center; 显式18px姓名行高",
+    "lightRows": 73,
+    "darkRows": 73,
+    "maxCenterDifferencePx": 0,
+    "finalKeyboardReference": "Tab名称/动作提示及Enter精确引用再次通过"
+  }
+}

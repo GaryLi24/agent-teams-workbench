@@ -1,0 +1,15 @@
+.character { color: var(--agent-light, #8fa174); overflow: visible; }
+:global(body[data-ds-dark-theme]) .character { color: var(--agent-dark, #a4b58b); }
+.body { transform-origin: 16px 25px; }
+.eyes { transform-box: fill-box; transform-origin: center; }
+.character[data-state='running'] .body { animation: work-type 1800ms ease-in-out infinite; }
+.character[data-state='running'] .eyes { animation: work-blink 3200ms ease-in-out infinite; }
+.character[data-state='provisioning'] .body { animation: waking 2400ms ease-in-out infinite; }
+.character[data-state='awaiting'] .body { transform: rotate(-4deg); }
+.character[data-state='failed'] .body { transform: rotate(-5deg) translateY(.6px); }
+.character[data-state='completed'] .body { animation: settle 650ms ease-out both; }
+@keyframes work-type { 0%,100% { transform: rotate(-2deg); } 50% { transform: translateY(.8px) rotate(2deg); } }
+@keyframes work-blink { 0%,76%,83%,100% { transform: scaleY(1); } 79% { transform: scaleY(.15); } }
+@keyframes waking { 0%,100% { opacity: .6; } 50% { opacity: 1; } }
+@keyframes settle { 0% { transform: translateY(1px); } 40% { transform: translateY(-1.5px); } 100% { transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .character, .character * { animation: none !important; transition: none !important; } }

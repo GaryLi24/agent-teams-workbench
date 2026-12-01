@@ -1,0 +1,3 @@
+- insert:
+    - id: gary-agent-teams
+      name: '@gary/dsh-agent-teams'

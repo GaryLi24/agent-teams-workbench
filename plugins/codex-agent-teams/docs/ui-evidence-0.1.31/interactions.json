@@ -1,0 +1,34 @@
+{
+  "environment": "本地隔离测试宿主，非 Codex 原生输入框",
+  "taskCardAndDetailReference": "@task:testing-upgrade-022 ",
+  "communicationReference": "@agent:01a1384f-00a7-7393-84f5-755509ad082b ",
+  "metadata": {
+    "target": "active",
+    "send": false
+  },
+  "preservedDraft": true,
+  "simulatedHostFocus": true,
+  "avatarRetainedMessagesTab": true,
+  "filtered": {
+    "filtersInToolbar": true,
+    "oldFullWidthToolbar": false,
+    "rows": 4,
+    "selectedTab": "通讯 73",
+    "senders": [
+      "Euclid",
+      "Euclid",
+      "Euclid",
+      "Euclid"
+    ],
+    "toolbarHeight": 36
+  },
+  "cleared": {
+    "rows": 73,
+    "toolbarHeight": 36
+  },
+  "keyboardAndTabPreservation": {
+    "rows": 4,
+    "selectedTab": "通讯 73",
+    "sender": "Euclid"
+  }
+}

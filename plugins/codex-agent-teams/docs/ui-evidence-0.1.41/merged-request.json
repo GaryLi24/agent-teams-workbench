@@ -1,0 +1,19 @@
+{
+  "method": "ui/update-model-context",
+  "content": [
+    {
+      "type": "text",
+      "text": "@agent:peirce ",
+      "_meta": {
+        "openai/title": "成员 · Peirce"
+      }
+    },
+    {
+      "type": "text",
+      "text": "@task:layout ",
+      "_meta": {
+        "openai/title": "任务 · 重建计划看板的信息层级与任务列表"
+      }
+    }
+  ]
+}

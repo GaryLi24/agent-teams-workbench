@@ -1,0 +1,35 @@
+{
+  "surface": "本地隔离宿主，非Codex原生验收",
+  "default": {
+    "card": {
+      "bottom": 270,
+      "height": 120,
+      "left": 323,
+      "right": 573,
+      "top": 150,
+      "width": 250,
+      "x": 323,
+      "y": 150
+    },
+    "opacity": "0",
+    "pointerEvents": "none",
+    "reference": {
+      "bottom": 184,
+      "height": 26,
+      "left": 540,
+      "right": 566,
+      "top": 158,
+      "width": 26,
+      "x": 540,
+      "y": 158
+    }
+  },
+  "hoverOpacity": "1",
+  "afterLeave": "0",
+  "keyboard": {
+    "focused": true,
+    "opacity": "1"
+  },
+  "reference": "原有草稿 @task:test-files ",
+  "geometryUnchanged": true
+}

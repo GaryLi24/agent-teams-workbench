@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "codex-agent-teams": {
+      "command": "node",
+      "args": [
+        "./dist/server.mjs"
+      ],
+      "cwd": ".",
+      "env_vars": [
+        "CODEX_AGENT_TEAMS_DATA",
+        "CODEX_HOME"
+      ]
+    }
+  }
+}

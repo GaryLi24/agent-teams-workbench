@@ -1,0 +1,1028 @@
+{
+  "light": [
+    {
+      "align": "center",
+      "arrowCenter": -11129,
+      "avatarCenter": -11129,
+      "name": "主控",
+      "textCenter": -11129
+    },
+    {
+      "align": "center",
+      "arrowCenter": -11015.90625,
+      "avatarCenter": -11015.90625,
+      "name": "Harvey",
+      "textCenter": -11015.90625
+    },
+    {
+      "align": "center",
+      "arrowCenter": -10902.8125,
+      "avatarCenter": -10902.8125,
+      "name": "主控",
+      "textCenter": -10902.8125
+    },
+    {
+      "align": "center",
+      "arrowCenter": -10789.71875,
+      "avatarCenter": -10789.71875,
+      "name": "Harvey",
+      "textCenter": -10789.71875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -10676.625,
+      "avatarCenter": -10676.625,
+      "name": "主控",
+      "textCenter": -10676.625
+    },
+    {
+      "align": "center",
+      "arrowCenter": -10563.53125,
+      "avatarCenter": -10563.53125,
+      "name": "主控",
+      "textCenter": -10563.53125
+    },
+    {
+      "align": "center",
+      "arrowCenter": -10450.4375,
+      "avatarCenter": -10450.4375,
+      "name": "主控",
+      "textCenter": -10450.4375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -10337.34375,
+      "avatarCenter": -10337.34375,
+      "name": "Ohm",
+      "textCenter": -10337.34375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -10157.96875,
+      "avatarCenter": -10157.96875,
+      "name": "Dalton",
+      "textCenter": -10157.96875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -9978.59375,
+      "avatarCenter": -9978.59375,
+      "name": "Harvey",
+      "textCenter": -9978.59375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -9799.21875,
+      "avatarCenter": -9799.21875,
+      "name": "主控",
+      "textCenter": -9799.21875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -9686.125,
+      "avatarCenter": -9686.125,
+      "name": "主控",
+      "textCenter": -9686.125
+    },
+    {
+      "align": "center",
+      "arrowCenter": -9573.03125,
+      "avatarCenter": -9573.03125,
+      "name": "Ohm",
+      "textCenter": -9573.03125
+    },
+    {
+      "align": "center",
+      "arrowCenter": -9393.65625,
+      "avatarCenter": -9393.65625,
+      "name": "主控",
+      "textCenter": -9393.65625
+    },
+    {
+      "align": "center",
+      "arrowCenter": -9280.5625,
+      "avatarCenter": -9280.5625,
+      "name": "Euclid",
+      "textCenter": -9280.5625
+    },
+    {
+      "align": "center",
+      "arrowCenter": -9101.1875,
+      "avatarCenter": -9101.1875,
+      "name": "主控",
+      "textCenter": -9101.1875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -8988.09375,
+      "avatarCenter": -8988.09375,
+      "name": "主控",
+      "textCenter": -8988.09375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -8808.71875,
+      "avatarCenter": -8808.71875,
+      "name": "Euclid",
+      "textCenter": -8808.71875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -8629.34375,
+      "avatarCenter": -8629.34375,
+      "name": "主控",
+      "textCenter": -8629.34375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -8449.96875,
+      "avatarCenter": -8449.96875,
+      "name": "Dalton",
+      "textCenter": -8449.96875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -8270.59375,
+      "avatarCenter": -8270.59375,
+      "name": "主控",
+      "textCenter": -8270.59375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -8091.21875,
+      "avatarCenter": -8091.21875,
+      "name": "主控",
+      "textCenter": -8091.21875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -7911.84375,
+      "avatarCenter": -7911.84375,
+      "name": "主控",
+      "textCenter": -7911.84375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -7732.46875,
+      "avatarCenter": -7732.46875,
+      "name": "Euclid",
+      "textCenter": -7732.46875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -7553.09375,
+      "avatarCenter": -7553.09375,
+      "name": "Dalton",
+      "textCenter": -7553.09375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -7373.71875,
+      "avatarCenter": -7373.71875,
+      "name": "主控",
+      "textCenter": -7373.71875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -7194.34375,
+      "avatarCenter": -7194.34375,
+      "name": "Dalton",
+      "textCenter": -7194.34375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -7014.96875,
+      "avatarCenter": -7014.96875,
+      "name": "主控",
+      "textCenter": -7014.96875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -6835.59375,
+      "avatarCenter": -6835.59375,
+      "name": "Euclid",
+      "textCenter": -6835.59375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -6656.21875,
+      "avatarCenter": -6656.21875,
+      "name": "主控",
+      "textCenter": -6656.21875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -6476.84375,
+      "avatarCenter": -6476.84375,
+      "name": "Wegener",
+      "textCenter": -6476.84375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -6297.46875,
+      "avatarCenter": -6297.46875,
+      "name": "主控",
+      "textCenter": -6297.46875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -6184.375,
+      "avatarCenter": -6184.375,
+      "name": "主控",
+      "textCenter": -6184.375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -6071.28125,
+      "avatarCenter": -6071.28125,
+      "name": "Wegener",
+      "textCenter": -6071.28125
+    },
+    {
+      "align": "center",
+      "arrowCenter": -5891.90625,
+      "avatarCenter": -5891.90625,
+      "name": "主控",
+      "textCenter": -5891.90625
+    },
+    {
+      "align": "center",
+      "arrowCenter": -5712.53125,
+      "avatarCenter": -5712.53125,
+      "name": "Wegener",
+      "textCenter": -5712.53125
+    },
+    {
+      "align": "center",
+      "arrowCenter": -5533.15625,
+      "avatarCenter": -5533.15625,
+      "name": "主控",
+      "textCenter": -5533.15625
+    },
+    {
+      "align": "center",
+      "arrowCenter": -5353.78125,
+      "avatarCenter": -5353.78125,
+      "name": "Wegener",
+      "textCenter": -5353.78125
+    },
+    {
+      "align": "center",
+      "arrowCenter": -5174.40625,
+      "avatarCenter": -5174.40625,
+      "name": "主控",
+      "textCenter": -5174.40625
+    },
+    {
+      "align": "center",
+      "arrowCenter": -4995.03125,
+      "avatarCenter": -4995.03125,
+      "name": "主控",
+      "textCenter": -4995.03125
+    },
+    {
+      "align": "center",
+      "arrowCenter": -4881.9375,
+      "avatarCenter": -4881.9375,
+      "name": "主控",
+      "textCenter": -4881.9375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -4702.5625,
+      "avatarCenter": -4702.5625,
+      "name": "主控",
+      "textCenter": -4702.5625
+    },
+    {
+      "align": "center",
+      "arrowCenter": -4545.28125,
+      "avatarCenter": -4545.28125,
+      "name": "Wegener",
+      "textCenter": -4545.28125
+    },
+    {
+      "align": "center",
+      "arrowCenter": -4365.90625,
+      "avatarCenter": -4365.90625,
+      "name": "主控",
+      "textCenter": -4365.90625
+    },
+    {
+      "align": "center",
+      "arrowCenter": -4208.625,
+      "avatarCenter": -4208.625,
+      "name": "主控",
+      "textCenter": -4208.625
+    },
+    {
+      "align": "center",
+      "arrowCenter": -4051.34375,
+      "avatarCenter": -4051.34375,
+      "name": "Feynman",
+      "textCenter": -4051.34375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -3916.15625,
+      "avatarCenter": -3916.15625,
+      "name": "Bohr",
+      "textCenter": -3916.15625
+    },
+    {
+      "align": "center",
+      "arrowCenter": -3780.96875,
+      "avatarCenter": -3780.96875,
+      "name": "主控",
+      "textCenter": -3780.96875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -3601.59375,
+      "avatarCenter": -3601.59375,
+      "name": "主控",
+      "textCenter": -3601.59375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -3422.21875,
+      "avatarCenter": -3422.21875,
+      "name": "Bohr",
+      "textCenter": -3422.21875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -3242.84375,
+      "avatarCenter": -3242.84375,
+      "name": "Feynman",
+      "textCenter": -3242.84375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -3063.46875,
+      "avatarCenter": -3063.46875,
+      "name": "主控",
+      "textCenter": -3063.46875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -2884.09375,
+      "avatarCenter": -2884.09375,
+      "name": "主控",
+      "textCenter": -2884.09375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -2704.71875,
+      "avatarCenter": -2704.71875,
+      "name": "Bohr",
+      "textCenter": -2704.71875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -2525.34375,
+      "avatarCenter": -2525.34375,
+      "name": "Feynman",
+      "textCenter": -2525.34375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -2345.96875,
+      "avatarCenter": -2345.96875,
+      "name": "主控",
+      "textCenter": -2345.96875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -2166.59375,
+      "avatarCenter": -2166.59375,
+      "name": "Bohr",
+      "textCenter": -2166.59375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -1987.21875,
+      "avatarCenter": -1987.21875,
+      "name": "主控",
+      "textCenter": -1987.21875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -1807.84375,
+      "avatarCenter": -1807.84375,
+      "name": "Bohr",
+      "textCenter": -1807.84375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -1628.46875,
+      "avatarCenter": -1628.46875,
+      "name": "主控",
+      "textCenter": -1628.46875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -1449.09375,
+      "avatarCenter": -1449.09375,
+      "name": "Bohr",
+      "textCenter": -1449.09375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -1269.71875,
+      "avatarCenter": -1269.71875,
+      "name": "主控",
+      "textCenter": -1269.71875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -1090.34375,
+      "avatarCenter": -1090.34375,
+      "name": "Bohr",
+      "textCenter": -1090.34375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -910.96875,
+      "avatarCenter": -910.96875,
+      "name": "主控",
+      "textCenter": -910.96875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -731.59375,
+      "avatarCenter": -731.59375,
+      "name": "Bohr",
+      "textCenter": -731.59375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -552.21875,
+      "avatarCenter": -552.21875,
+      "name": "主控",
+      "textCenter": -552.21875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -372.84375,
+      "avatarCenter": -372.84375,
+      "name": "Bohr",
+      "textCenter": -372.84375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -193.46875,
+      "avatarCenter": -193.46875,
+      "name": "主控",
+      "textCenter": -193.46875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -14.09375,
+      "avatarCenter": -14.09375,
+      "name": "Feynman",
+      "textCenter": -14.09375
+    },
+    {
+      "align": "center",
+      "arrowCenter": 165.28125,
+      "avatarCenter": 165.28125,
+      "name": "主控",
+      "textCenter": 165.28125
+    },
+    {
+      "align": "center",
+      "arrowCenter": 344.65625,
+      "avatarCenter": 344.65625,
+      "name": "主控",
+      "textCenter": 344.65625
+    },
+    {
+      "align": "center",
+      "arrowCenter": 524.03125,
+      "avatarCenter": 524.03125,
+      "name": "Feynman",
+      "textCenter": 524.03125
+    },
+    {
+      "align": "center",
+      "arrowCenter": 703.40625,
+      "avatarCenter": 703.40625,
+      "name": "Bohr",
+      "textCenter": 703.40625
+    }
+  ],
+  "dark": [
+    {
+      "align": "center",
+      "arrowCenter": -11129,
+      "avatarCenter": -11129,
+      "name": "主控",
+      "textCenter": -11129
+    },
+    {
+      "align": "center",
+      "arrowCenter": -11015.90625,
+      "avatarCenter": -11015.90625,
+      "name": "Harvey",
+      "textCenter": -11015.90625
+    },
+    {
+      "align": "center",
+      "arrowCenter": -10902.8125,
+      "avatarCenter": -10902.8125,
+      "name": "主控",
+      "textCenter": -10902.8125
+    },
+    {
+      "align": "center",
+      "arrowCenter": -10789.71875,
+      "avatarCenter": -10789.71875,
+      "name": "Harvey",
+      "textCenter": -10789.71875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -10676.625,
+      "avatarCenter": -10676.625,
+      "name": "主控",
+      "textCenter": -10676.625
+    },
+    {
+      "align": "center",
+      "arrowCenter": -10563.53125,
+      "avatarCenter": -10563.53125,
+      "name": "主控",
+      "textCenter": -10563.53125
+    },
+    {
+      "align": "center",
+      "arrowCenter": -10450.4375,
+      "avatarCenter": -10450.4375,
+      "name": "主控",
+      "textCenter": -10450.4375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -10337.34375,
+      "avatarCenter": -10337.34375,
+      "name": "Ohm",
+      "textCenter": -10337.34375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -10157.96875,
+      "avatarCenter": -10157.96875,
+      "name": "Dalton",
+      "textCenter": -10157.96875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -9978.59375,
+      "avatarCenter": -9978.59375,
+      "name": "Harvey",
+      "textCenter": -9978.59375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -9799.21875,
+      "avatarCenter": -9799.21875,
+      "name": "主控",
+      "textCenter": -9799.21875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -9686.125,
+      "avatarCenter": -9686.125,
+      "name": "主控",
+      "textCenter": -9686.125
+    },
+    {
+      "align": "center",
+      "arrowCenter": -9573.03125,
+      "avatarCenter": -9573.03125,
+      "name": "Ohm",
+      "textCenter": -9573.03125
+    },
+    {
+      "align": "center",
+      "arrowCenter": -9393.65625,
+      "avatarCenter": -9393.65625,
+      "name": "主控",
+      "textCenter": -9393.65625
+    },
+    {
+      "align": "center",
+      "arrowCenter": -9280.5625,
+      "avatarCenter": -9280.5625,
+      "name": "Euclid",
+      "textCenter": -9280.5625
+    },
+    {
+      "align": "center",
+      "arrowCenter": -9101.1875,
+      "avatarCenter": -9101.1875,
+      "name": "主控",
+      "textCenter": -9101.1875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -8988.09375,
+      "avatarCenter": -8988.09375,
+      "name": "主控",
+      "textCenter": -8988.09375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -8808.71875,
+      "avatarCenter": -8808.71875,
+      "name": "Euclid",
+      "textCenter": -8808.71875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -8629.34375,
+      "avatarCenter": -8629.34375,
+      "name": "主控",
+      "textCenter": -8629.34375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -8449.96875,
+      "avatarCenter": -8449.96875,
+      "name": "Dalton",
+      "textCenter": -8449.96875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -8270.59375,
+      "avatarCenter": -8270.59375,
+      "name": "主控",
+      "textCenter": -8270.59375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -8091.21875,
+      "avatarCenter": -8091.21875,
+      "name": "主控",
+      "textCenter": -8091.21875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -7911.84375,
+      "avatarCenter": -7911.84375,
+      "name": "主控",
+      "textCenter": -7911.84375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -7732.46875,
+      "avatarCenter": -7732.46875,
+      "name": "Euclid",
+      "textCenter": -7732.46875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -7553.09375,
+      "avatarCenter": -7553.09375,
+      "name": "Dalton",
+      "textCenter": -7553.09375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -7373.71875,
+      "avatarCenter": -7373.71875,
+      "name": "主控",
+      "textCenter": -7373.71875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -7194.34375,
+      "avatarCenter": -7194.34375,
+      "name": "Dalton",
+      "textCenter": -7194.34375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -7014.96875,
+      "avatarCenter": -7014.96875,
+      "name": "主控",
+      "textCenter": -7014.96875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -6835.59375,
+      "avatarCenter": -6835.59375,
+      "name": "Euclid",
+      "textCenter": -6835.59375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -6656.21875,
+      "avatarCenter": -6656.21875,
+      "name": "主控",
+      "textCenter": -6656.21875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -6476.84375,
+      "avatarCenter": -6476.84375,
+      "name": "Wegener",
+      "textCenter": -6476.84375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -6297.46875,
+      "avatarCenter": -6297.46875,
+      "name": "主控",
+      "textCenter": -6297.46875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -6184.375,
+      "avatarCenter": -6184.375,
+      "name": "主控",
+      "textCenter": -6184.375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -6071.28125,
+      "avatarCenter": -6071.28125,
+      "name": "Wegener",
+      "textCenter": -6071.28125
+    },
+    {
+      "align": "center",
+      "arrowCenter": -5891.90625,
+      "avatarCenter": -5891.90625,
+      "name": "主控",
+      "textCenter": -5891.90625
+    },
+    {
+      "align": "center",
+      "arrowCenter": -5712.53125,
+      "avatarCenter": -5712.53125,
+      "name": "Wegener",
+      "textCenter": -5712.53125
+    },
+    {
+      "align": "center",
+      "arrowCenter": -5533.15625,
+      "avatarCenter": -5533.15625,
+      "name": "主控",
+      "textCenter": -5533.15625
+    },
+    {
+      "align": "center",
+      "arrowCenter": -5353.78125,
+      "avatarCenter": -5353.78125,
+      "name": "Wegener",
+      "textCenter": -5353.78125
+    },
+    {
+      "align": "center",
+      "arrowCenter": -5174.40625,
+      "avatarCenter": -5174.40625,
+      "name": "主控",
+      "textCenter": -5174.40625
+    },
+    {
+      "align": "center",
+      "arrowCenter": -4995.03125,
+      "avatarCenter": -4995.03125,
+      "name": "主控",
+      "textCenter": -4995.03125
+    },
+    {
+      "align": "center",
+      "arrowCenter": -4881.9375,
+      "avatarCenter": -4881.9375,
+      "name": "主控",
+      "textCenter": -4881.9375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -4702.5625,
+      "avatarCenter": -4702.5625,
+      "name": "主控",
+      "textCenter": -4702.5625
+    },
+    {
+      "align": "center",
+      "arrowCenter": -4545.28125,
+      "avatarCenter": -4545.28125,
+      "name": "Wegener",
+      "textCenter": -4545.28125
+    },
+    {
+      "align": "center",
+      "arrowCenter": -4365.90625,
+      "avatarCenter": -4365.90625,
+      "name": "主控",
+      "textCenter": -4365.90625
+    },
+    {
+      "align": "center",
+      "arrowCenter": -4208.625,
+      "avatarCenter": -4208.625,
+      "name": "主控",
+      "textCenter": -4208.625
+    },
+    {
+      "align": "center",
+      "arrowCenter": -4051.34375,
+      "avatarCenter": -4051.34375,
+      "name": "Feynman",
+      "textCenter": -4051.34375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -3916.15625,
+      "avatarCenter": -3916.15625,
+      "name": "Bohr",
+      "textCenter": -3916.15625
+    },
+    {
+      "align": "center",
+      "arrowCenter": -3780.96875,
+      "avatarCenter": -3780.96875,
+      "name": "主控",
+      "textCenter": -3780.96875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -3601.59375,
+      "avatarCenter": -3601.59375,
+      "name": "主控",
+      "textCenter": -3601.59375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -3422.21875,
+      "avatarCenter": -3422.21875,
+      "name": "Bohr",
+      "textCenter": -3422.21875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -3242.84375,
+      "avatarCenter": -3242.84375,
+      "name": "Feynman",
+      "textCenter": -3242.84375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -3063.46875,
+      "avatarCenter": -3063.46875,
+      "name": "主控",
+      "textCenter": -3063.46875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -2884.09375,
+      "avatarCenter": -2884.09375,
+      "name": "主控",
+      "textCenter": -2884.09375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -2704.71875,
+      "avatarCenter": -2704.71875,
+      "name": "Bohr",
+      "textCenter": -2704.71875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -2525.34375,
+      "avatarCenter": -2525.34375,
+      "name": "Feynman",
+      "textCenter": -2525.34375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -2345.96875,
+      "avatarCenter": -2345.96875,
+      "name": "主控",
+      "textCenter": -2345.96875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -2166.59375,
+      "avatarCenter": -2166.59375,
+      "name": "Bohr",
+      "textCenter": -2166.59375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -1987.21875,
+      "avatarCenter": -1987.21875,
+      "name": "主控",
+      "textCenter": -1987.21875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -1807.84375,
+      "avatarCenter": -1807.84375,
+      "name": "Bohr",
+      "textCenter": -1807.84375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -1628.46875,
+      "avatarCenter": -1628.46875,
+      "name": "主控",
+      "textCenter": -1628.46875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -1449.09375,
+      "avatarCenter": -1449.09375,
+      "name": "Bohr",
+      "textCenter": -1449.09375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -1269.71875,
+      "avatarCenter": -1269.71875,
+      "name": "主控",
+      "textCenter": -1269.71875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -1090.34375,
+      "avatarCenter": -1090.34375,
+      "name": "Bohr",
+      "textCenter": -1090.34375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -910.96875,
+      "avatarCenter": -910.96875,
+      "name": "主控",
+      "textCenter": -910.96875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -731.59375,
+      "avatarCenter": -731.59375,
+      "name": "Bohr",
+      "textCenter": -731.59375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -552.21875,
+      "avatarCenter": -552.21875,
+      "name": "主控",
+      "textCenter": -552.21875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -372.84375,
+      "avatarCenter": -372.84375,
+      "name": "Bohr",
+      "textCenter": -372.84375
+    },
+    {
+      "align": "center",
+      "arrowCenter": -193.46875,
+      "avatarCenter": -193.46875,
+      "name": "主控",
+      "textCenter": -193.46875
+    },
+    {
+      "align": "center",
+      "arrowCenter": -14.09375,
+      "avatarCenter": -14.09375,
+      "name": "Feynman",
+      "textCenter": -14.09375
+    },
+    {
+      "align": "center",
+      "arrowCenter": 165.28125,
+      "avatarCenter": 165.28125,
+      "name": "主控",
+      "textCenter": 165.28125
+    },
+    {
+      "align": "center",
+      "arrowCenter": 344.65625,
+      "avatarCenter": 344.65625,
+      "name": "主控",
+      "textCenter": 344.65625
+    },
+    {
+      "align": "center",
+      "arrowCenter": 524.03125,
+      "avatarCenter": 524.03125,
+      "name": "Feynman",
+      "textCenter": 524.03125
+    },
+    {
+      "align": "center",
+      "arrowCenter": 703.40625,
+      "avatarCenter": 703.40625,
+      "name": "Bohr",
+      "textCenter": 703.40625
+    }
+  ]
+}

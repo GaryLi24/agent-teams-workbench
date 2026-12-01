@@ -1,0 +1,27 @@
+{
+  "name": "codex-agent-teams",
+  "version": "1.0.0",
+  "description": "Codex 原生多 Agent 执行流程可视化工作台",
+  "author": {
+    "name": "garyli24"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "Agent Teams",
+    "shortDescription": "查看团队画布、执行状态与成员通讯",
+    "longDescription": "通过公开 Hooks 和 MCP Apps 被动展示原生团队关系、执行过程、计划与通信；不要求额外登记，不接管任务编排。",
+    "developerName": "garyli24",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "logo": "./assets/logo.svg",
+    "composerIcon": "./assets/logo.svg",
+    "defaultPrompt": [
+      "打开当前对话的 Agent Teams 可视化工作台，按原任务继续执行。"
+    ]
+  }
+}

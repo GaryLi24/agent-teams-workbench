@@ -1,0 +1,12 @@
+{
+  "method": "ui/update-model-context",
+  "content": [
+    {
+      "type": "text",
+      "text": "@agent:hypatia ",
+      "_meta": {
+        "openai/title": "成员 · Hypatia"
+      }
+    }
+  ]
+}

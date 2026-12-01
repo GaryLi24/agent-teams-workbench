@@ -1,0 +1,207 @@
+[
+  {
+    "status": "fulfilled",
+    "value": {
+      "result": {
+        "type": "object",
+        "value": [
+          {
+            "style": "translate(755px, 320px)",
+            "t": 0
+          },
+          {
+            "style": "translate(755px, 320px)",
+            "t": 16.90000009536743
+          },
+          {
+            "style": "translate(755px, 320px)",
+            "t": 38.90000009536743
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 55.5
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 73.5
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 91
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 108.90000009536745
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 126.10000014305116
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 143.70000004768372
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 160.70000004768372
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 177.5
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 194.60000014305115
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 211.70000004768372
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 228.60000014305115
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 245.40000009536743
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 262.5
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 279.10000014305115
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 296.2000000476837
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 312.40000009536743
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 329.5
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 346.60000014305115
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 363.7000000476837
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 380.7000000476837
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 397.2000000476837
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 414.2999999523163
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 431.40000009536743
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 448.60000014305115
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 465.7000000476837
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 482.90000009536743
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 499.90000009536743
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 516.9000000953674
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 533.2000000476837
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 550.2000000476837
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 567.4000000953674
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 584.2999999523163
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 601.5
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 618.5
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 635.6000001430511
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 652.7999999523163
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 669.9000000953674
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 687.1000001430511
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 703.7000000476837
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 720
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 736.9000000953674
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 754
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 770.4000000953674
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 787.6000001430511
+          },
+          {
+            "style": "translate(650px, 320px)",
+            "t": 804.2000000476837
+          }
+        ]
+      }
+    }
+  },
+  {
+    "status": "fulfilled"
+  }
+]

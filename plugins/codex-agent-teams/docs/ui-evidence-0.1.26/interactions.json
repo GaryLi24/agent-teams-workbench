@@ -1,0 +1,71 @@
+{
+  "version": "0.1.26",
+  "date": "2026-10-14",
+  "surface": "local-read-only-AppBridge-preview",
+  "snapshot": {
+    "members": 8,
+    "messages": 73,
+    "tasks": 19
+  },
+  "ownership": {
+    "straightPaths": 8,
+    "sourceTargetFrontCenterYMaxDifference": 0
+  },
+  "relations": {
+    "parentEdges": 7,
+    "communicationEdges": 7,
+    "portYDifference": 18
+  },
+  "locate": {
+    "initialZoom": 1,
+    "manualZoomOut": 0.694444,
+    "restoredZoom": 1
+  },
+  "selection": {
+    "member": "Euclid",
+    "before": "translate(25px, -498px) scale(1)",
+    "afterSelect": "translate(25px, -498px) scale(1)",
+    "afterLocate": "translate(25px, -696px) scale(1)"
+  },
+  "dataRefresh": {
+    "before": "translate(25px, -673px) scale(1)",
+    "after": "translate(25px, -673px) scale(1)"
+  },
+  "deckSwitch": {
+    "owner": "主控",
+    "from": 7,
+    "to": 6,
+    "returnedCurrent": true,
+    "straightOwnershipAfter": 8
+  },
+  "desktopSizes": [
+    {
+      "width": 1280,
+      "height": 720,
+      "zoom": 1
+    },
+    {
+      "width": 970,
+      "height": 600,
+      "zoom": 1
+    },
+    {
+      "width": 620,
+      "height": 720,
+      "zoom": 0.9,
+      "horizontalPanNeededForFullTasks": true
+    }
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "browserException": {
+    "historicalCount": 1,
+    "message": "MutationObserver observe parameter is not Node",
+    "source": "unconfirmed",
+    "reloadAndKeyActionsExceptionEvents": 0
+  },
+  "hostAcceptance": "pending-user-update",
+  "temporaryOverridesReset": true
+}

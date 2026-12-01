@@ -1,0 +1,206 @@
+.office {
+  --office-surface: var(--dsw-alias-bg-base);
+  display: grid;
+  grid-template-rows: 44px minmax(200px, 1fr) minmax(130px, 25%);
+  height: 100%;
+  min-height: 0;
+  color: var(--dsw-alias-label-primary);
+  background: var(--dsw-alias-bg-layer-1);
+  font: var(--dsw-font-xxs-12);
+}
+.office[hidden] { display: none; }
+.summary { display: flex; align-items: center; gap: 28px; padding: 0 20px; border-bottom: .5px solid var(--dsw-alias-border-l1); }
+.summary > button { display: flex; align-items: center; gap: 8px; white-space: nowrap; padding: 6px 0; border: 0; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.summary > button:hover span { color: var(--dsw-alias-label-primary); }
+.summary > button:focus-visible { outline: 2px solid var(--dsw-alias-brand-primary); outline-offset: 3px; }
+.summary strong { font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.summary span, .summary small { color: var(--dsw-alias-label-secondary); font-size: 12px; font-weight: 400; }
+.liveDot, .waitDot { width: 6px; height: 6px; border-radius: 50%; background: var(--dsw-alias-state-idle-primary); filter: brightness(1.4) drop-shadow(0 0 .75px var(--dsw-alias-state-idle-primary)); }
+.waitDot { background: var(--dsw-alias-state-warn-primary); filter: brightness(1.4) drop-shadow(0 0 .75px var(--dsw-alias-state-warn-primary)); }
+.summary .readOnly { margin-left: auto; color: var(--dsw-alias-label-tertiary); }
+.stage { position: relative; min-height: 0; overflow: hidden; background: #252c27; }
+.scene3d { width: 100%; height: 100%; position: relative; }
+.scene3d canvas { display: block; touch-action: none; }
+.sceneUnavailable { display: grid; place-content: center; height: 100%; color: var(--dsw-alias-label-secondary); }
+.sceneLabels { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.sceneLabels button {
+  position: absolute; left: 0; top: 0; visibility: hidden; pointer-events: auto; display: flex; align-items: center; gap: 6px;
+  padding: 5px 8px; border: .5px solid #bfc4a633; border-radius: 4px; background: #283629dd; color: #ebe6cf;
+  font: 400 12px/1.3 -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif; cursor: pointer; white-space: nowrap;
+}
+.sceneLabels button strong { font-size: 12px; font-weight: 500; max-width: 100px; overflow: hidden; text-overflow: ellipsis; }
+.sceneLabels button span { display: none; color: #c5ccb5; font-size: 12px; }
+.sceneLabels button:hover span, .sceneLabels button:focus-visible span, .sceneLabels [data-selected='true'] span, .sceneLabels [data-state='awaiting'] span { display: block; }
+/* 物件计数只在 hover/聚焦时可见，并作为聚焦描述播报，不占用常驻标签。 */
+.objectCount { margin-left: 4px; color: inherit; font-size: 12px; font-weight: 500; font-variant-numeric: tabular-nums; }
+.sceneLabels button:hover, .sceneLabels [data-selected='true'] { border-color: #c8b58988; background: #3d4935; }
+.sceneLabels button[data-office-object] { background: #c4b082; color: #303b2c; border-color: #ddcc9e; padding: 6px 9px; box-shadow: 0 2px 0 #0003; }
+.sceneLabels button[data-office-object] > span { display: inline; color: inherit; font-size: 14px; }
+.sceneLabels button[data-office-object]:hover { background: #d6c494; }
+.sceneLabels button:focus-visible { outline: 2px solid #e6c58a; outline-offset: 2px; }
+.cameraControls { position: absolute; bottom: 12px; right: 16px; display: flex; gap: 2px; padding: 3px; border-radius: 6px; background: var(--office-surface); }
+.activity { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(220px, 1fr); min-height: 0; border-top: .5px solid var(--dsw-alias-border-l1); background: var(--office-surface); }
+.roster, .messages { min-width: 0; min-height: 0; overflow: auto; padding: 8px 16px; scrollbar-gutter: stable; }
+.messages { border-left: .5px solid var(--dsw-alias-border-l1); }
+.memberRow { display: flex; align-items: center; gap: 14px; min-height: 48px; border-bottom: .5px solid var(--dsw-alias-border-l1); }
+.memberRow:last-child { border: 0; }
+.memberButton { display: flex; align-items: center; gap: 10px; width: 145px; min-width: 0; flex: 0 0 auto; padding: 4px 0; border: 0; color: inherit; background: transparent; text-align: left; font: inherit; cursor: pointer; }
+.avatar { flex: none; width: 30px; height: 30px; }
+.memberButton > span { display: flex; flex-direction: column; min-width: 0; gap: 3px; }
+.memberButton strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 500; color: var(--agent-light); }
+:global(body[data-ds-dark-theme]) .memberButton strong { color: var(--agent-dark); }
+.memberButton small { font-size: 12px; color: var(--dsw-alias-state-idle-primary); filter: brightness(1.4); }
+.memberButton:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+.currentTask:hover, .messages button:hover strong { color: var(--dsw-alias-label-primary); text-decoration: underline; text-underline-offset: 3px; }
+.currentTask { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: block; padding: 8px 0; border: 0; background: transparent; color: var(--dsw-alias-label-secondary); font: inherit; text-align: left; cursor: pointer; }
+.currentTask i { display: inline-block; width: 6px; height: 6px; margin-right: 7px; border-radius: 50%; background: #acb49b; }
+.currentTask i[data-task-status='in_progress'] { background: #bdaa7d; }
+.noTask { min-width: 0; color: var(--dsw-alias-label-tertiary); font-size: 12px; }
+.messages header { display: flex; align-items: center; gap: 8px; padding: 5px 0; font-size: 12px; }
+.messages header strong { font-weight: 500; }
+.messages header > span { color: var(--dsw-alias-label-tertiary); }
+.messages > button { display: block; width: 100%; padding: 7px 0; text-align: left; color: inherit; border: 0; background: transparent; font: inherit; cursor: pointer; }
+.messages > button > span { display: flex; align-items: center; gap: 7px; min-width: 0; }
+.messages > button strong { max-width: 30%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 500; }
+.messages i { font-style: normal; color: var(--dsw-alias-label-tertiary); }
+.messages > button small { margin-left: auto; color: var(--dsw-alias-label-tertiary); font-size: 12px; }
+.messages > button p { margin: 5px 0 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--dsw-alias-label-secondary); line-height: 1.5; }
+.messages .viewAll { margin-left: auto; padding: 3px 0; color: var(--dsw-alias-label-secondary); border: 0; background: transparent; font: inherit; cursor: pointer; }
+.messages .warning { white-space: normal; color: var(--dsw-alias-state-error-primary); }
+.memberButton:focus-visible, .currentTask:focus-visible, .messages button:focus-visible { outline: 2px solid var(--dsw-alias-brand-primary); outline-offset: 1px; border-radius: 4px; }
+@container (max-width: 760px) {
+  .summary { gap: 16px; padding-inline: 12px; }
+  .memberButton { width: 120px; }
+  .activity { grid-template-columns: minmax(0, 1fr); }
+  .messages { display: none; }
+  .memberRow { gap: 8px; }
+  .roster, .messages { padding-inline: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .office * { animation: none !important; transition: none !important; }
+}
+
+/* 场景占满可用空间，信息以游戏 HUD、物件名牌和按需浮窗出现。 */
+.office { display: block; position: relative; }
+.stage { position: absolute; inset: 0; }
+.progress {
+  position: absolute; z-index: 13; top: 64px; left: 24px; width: fit-content; max-width: min(480px, 44%);
+  display: grid; gap: 5px; padding: 0; border: 0; background: transparent; color: #fff4db;
+  text-align: left; font: inherit; text-shadow: 0 1px 3px #111a11, 0 2px 9px #111a1180; cursor: pointer;
+}
+.progress > span { color: #ecd4a1; font-size: 13px; font-weight: 650; line-height: 1.35; }
+.progress > strong { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font-size: 22px; line-height: 1.35; font-weight: 650; overflow-wrap: anywhere; text-wrap: pretty; }
+.progress:hover > strong { text-decoration: underline; text-decoration-color: #ecd4a199; text-underline-offset: .18em; }
+.progress:focus-visible { outline: 2px solid #d5ba7d; outline-offset: 3px; }
+.runFallback { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); display: grid; justify-items: center; gap: 4px; padding: 8px 14px; border: 2px solid #a58a61; border-radius: 4px; background: #26342d; color: #f8d99b; white-space: nowrap; }
+.runFallback > strong { font-size: 18px; font-variant-numeric: tabular-nums; }
+.scene3d[data-spatial='false'] .sceneUnavailable { align-content: center; padding-top: 112px; box-sizing: border-box; }
+.summary { position: absolute; z-index: 13; top: 21px; left: 50%; transform: translateX(-50%); width: max-content; max-width: calc(100% - 32px); flex-wrap: wrap; justify-content: center; padding: 0; gap: 4px 16px; border: 0; pointer-events: auto; }
+.summary > button { padding: 4px 0; align-items: center; }
+.memberCounts, .memberCounts > span { display: inline-flex; align-items: center; gap: 16px; }
+.memberCounts > span { gap: 6px; }
+.summary .taskCount { border-inline-start: 1px solid color-mix(in srgb, var(--team-wood) 30%, transparent); padding-inline-start: 16px; }
+.summary strong { font-size: 17px; line-height: 1; color: var(--team-wood); }
+.summary small { font-size: 14px; }
+.summary span { color: #c8cbb5; }
+.liveDot { width: 8px; height: 8px; }
+.liveDot[data-live='true'] { background: var(--dsw-alias-state-success-primary); filter: brightness(1.4) drop-shadow(0 0 .75px var(--dsw-alias-state-success-primary)); }
+.crewList { position: absolute; z-index: 11; left: 24px; bottom: 25px; max-width: min(560px, calc(100% - 48px)); color: #d4d8bd; }
+.crewList > summary { font-size: 12px; cursor: pointer; }
+.crewList[open] { background: var(--team-panel-fill); box-shadow: var(--team-float-shadow); padding: 14px; border: 0; border-radius: 6px; bottom: 230px; max-height: 45%; overflow: auto; }
+.crewList .activity { display: block; border: 0; }
+.crewList .messages { display: none; }
+.crewList .roster { padding: 4px 0; }
+.cameraControls { bottom: 24px; right: 24px; background: #344031; }
+.sceneLabels button { flex-wrap: wrap; max-width: 220px; column-gap: 6px; box-shadow: 0 2px 0 #0004; }
+.sceneLabels button span { display: block; font-size: 12px; }
+.summary > button:focus-visible, .crewList > summary:focus-visible { outline: 2px solid #d5ba7d; outline-offset: 4px; }
+
+/* 状态由文字直接表达，颜色仅辅助辨认，不再叠加播放等符号。 */
+.sceneLabels button[data-office-member] > span { color: var(--dsw-alias-state-idle-primary); filter: brightness(1.4); }
+.sceneLabels button[data-state='running'] > span, .sceneLabels button[data-state='provisioning'] > span, .sceneLabels button[data-state='completed'] > span,
+.memberRow[data-state='running'] small, .memberRow[data-state='provisioning'] small, .memberRow[data-state='completed'] small { color: var(--dsw-alias-state-success-primary); }
+.sceneLabels button[data-state='awaiting'] > span, .sceneLabels button[data-state='blocked'] > span,
+.memberRow[data-state='awaiting'] small, .memberRow[data-state='blocked'] small { color: var(--dsw-alias-state-warn-primary); }
+.sceneLabels button[data-state='failed'] > span, .memberRow[data-state='failed'] small { color: var(--dsw-alias-state-error-primary); }
+
+/* 可点击物件直接使用 3D 提亮和轮廓；文本代理只在键盘聚焦或无 WebGL 时出现。 */
+.scene3d[data-spatial='true'] .sceneLabels button[data-office-object] {
+  width: 1px; height: 1px; padding: 0; border: 0; overflow: hidden;
+  clip-path: inset(50%); pointer-events: none; box-shadow: none;
+}
+.scene3d[data-spatial='true'] .sceneLabels button[data-office-object]:focus-visible {
+  width: max-content; height: auto; padding: 5px 8px; clip-path: none; overflow: visible;
+  background: #283629ee; color: #ebe6cf; pointer-events: auto;
+}
+.sceneLabels button[data-office-member] {
+  border: 0; border-radius: 3px; background: #29382c; color: #ebe6cf;
+  box-shadow: 1px 3px 6px #15200c38;
+}
+.sceneLabels button[data-office-member] strong { color: var(--agent-dark, #ebe6cf); font-size: 13px; font-weight: 700; max-width: 140px; }
+.speechBubble {
+  --speech-fill: #f2e6ca; --speech-edge: #9b8158; --speech-ink: #362f24;
+  position: absolute; width: max-content; box-sizing: border-box; padding: 6px 10px;
+  border: 1px solid var(--speech-edge); border-radius: 8px;
+  background-color: var(--speech-fill); color: var(--speech-ink);
+  box-shadow: 0 3px 7px #1c251e48;
+  font-size: 13px; font-weight: 550; line-height: 1.45; white-space: normal; overflow-wrap: anywhere;
+  text-align: left; pointer-events: none;
+}
+.speechBubble::before, .speechBubble::after {
+  content: ''; position: absolute; left: clamp(12px, var(--speech-tail-x, 50%), calc(100% - 12px)); top: 100%;
+  width: 14px; height: 9px; translate: -50% 0; clip-path: polygon(0 0, 100% 0, 55% 100%);
+  background-color: var(--speech-edge);
+}
+.speechBubble::after {
+  top: calc(100% - 1px); width: 11px; height: 8px; background-color: var(--speech-fill);
+}
+.agentBubble {
+  --speech-tail-x: calc(50% - var(--leisure-shift, 0px));
+  left: calc(50% + var(--leisure-shift, 0px)); bottom: calc(100% + 8px); translate: -50% 0;
+  display: none; max-width: 200px;
+}
+.scene3d[data-spatial='true'] :is([data-office-beat], [data-office-chatter]) { z-index: 1; }
+.scene3d[data-spatial='true'] :is([data-office-beat], [data-office-chatter]) .agentBubble { display: block; }
+[data-office-chatter='working'] .agentBubble { --speech-fill: #e5ebd7; --speech-edge: #82936e; --speech-ink: #293b30; }
+.catBubble {
+  --speech-fill: #f6e6cc; --speech-edge: #ad815c;
+  z-index: 2; inset: 0 auto auto 0; visibility: hidden;
+  display: grid; gap: 2px; max-width: min(230px, calc(100% - 16px));
+}
+.catBubble b { color: #854e39; font-size: 11px; font-weight: 700; }
+@container (max-width: 640px) { .catBubble { max-width: min(192px, calc(100% - 16px)); } }
+.scene3d[data-spatial='false'] .sceneLabels {
+  inset: auto 16px 16px; display: flex; flex-wrap: wrap; gap: 8px; overflow: visible;
+}
+.scene3d[data-spatial='false'] .sceneLabels button {
+  position: static; visibility: visible !important; transform: none !important;
+}
+
+/* 名牌只显示名字与状态，保留角色本体的 hover 高亮。 */
+.sceneLabels button[data-office-member]:hover,
+.sceneLabels button[data-office-member]:focus-visible { background: #384934; }
+.cameraControls { border: 0; border-radius: 4px; background: var(--team-panel-fill); box-shadow: var(--team-float-shadow); }
+
+.scene3d[data-spatial='true'] .sceneLabels button[data-office-clock][data-open='true'] {
+  width: max-content; height: auto; max-width: 260px; padding: 8px 12px; clip-path: none; overflow: visible;
+  pointer-events: auto; display: flex; flex-direction: column; align-items: flex-start; gap: 4px;
+  background: var(--team-panel-fill); color: var(--team-ink); border: 0; box-shadow: var(--team-float-shadow);
+}
+.sceneLabels button[data-office-clock] strong { max-width: none; }
+.sceneLabels button[data-office-clock] small { font-size: 12px; font-weight: 400; color: #d4d8bd; }
+
+/* 静止与异常不能沿用执行中的绿灯。 */
+.summary [data-attention='failed'] strong { color: #e5a28c; }
+.summary [data-attention='provisioning'] strong { color: #e3b57d; }
+@container (max-width: 1240px) {
+  .summary { top: 64px; }
+  .progress { top: 102px; max-width: min(400px, calc(100% - 48px)); }
+  .progress > strong { font-size: 20px; }
+}
+@container (max-width: 760px) {
+  .office:has(.summary [data-attention]) .progress { top: 132px; }
+}
+.progress strong { color: #ece9d6; }
+.summary small, .summary > button:hover span, .sceneUnavailable { color: #d4dcc3; }
+.cameraControls > button { color: #ece9d6; }

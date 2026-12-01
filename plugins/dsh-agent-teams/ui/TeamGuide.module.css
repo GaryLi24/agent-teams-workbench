@@ -1,0 +1,23 @@
+.bubble {
+  position: fixed;
+  z-index: 1000;
+  box-sizing: border-box;
+  width: min(300px, calc(100vw - 24px));
+  border: 1px solid var(--dsw-alias-border-l2);
+  border-radius: 10px;
+  background: var(--dsw-alias-bg-base);
+  color: var(--dsw-alias-label-primary);
+  box-shadow: 0 6px 24px rgb(0 0 0 / .14);
+  font: var(--dsw-font-xs-13);
+}
+.content { padding: 16px; max-height: calc(100vh - 58px); overflow: auto; }
+.bubble::before { content: ''; position: absolute; left: var(--guide-arrow); width: 8px; height: 8px; background: inherit; border: inherit; transform: translateX(-50%) rotate(45deg); }
+.bubble[data-side=bottom]::before { top: -5px; border-right: 0; border-bottom: 0; }
+.bubble[data-side=top]::before { bottom: -5px; border-left: 0; border-top: 0; }
+.bubble p { margin: 0; line-height: 1.6; overflow-wrap: anywhere; }
+.actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; }
+.actions button { min-height: 32px; padding: 0 10px; border: 0; border-radius: 6px; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.actions button:hover { background: var(--dsw-alias-interactive-bg-hover); }
+.actions .open { background: var(--dsw-alias-button-primary-fill); color: var(--dsw-alias-label-primary-inverted); }
+.actions .open:hover { background: var(--dsw-alias-button-primary-hover); }
+.actions button:focus-visible { outline: 2px solid var(--dsw-alias-brand-primary); outline-offset: 2px; }

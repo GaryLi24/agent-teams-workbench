@@ -1,0 +1,28 @@
+// 仅独立预览直接打入精确 0.2.3-alpha.2 的官方控件源码；正式包仍使用宿主模块身份。
+export { Button } from '../../../node_modules/@deepseek-ai/dsh-client-ui-primitives/src/Button.tsx'
+export { Input } from '../../../node_modules/@deepseek-ai/dsh-client-ui-primitives/src/Input.tsx'
+export { Checkbox } from '../../../node_modules/@deepseek-ai/dsh-client-ui-primitives/src/Checkbox.tsx'
+export { Tooltip } from '../../../node_modules/@deepseek-ai/dsh-client-ui-primitives/src/Tooltip.tsx'
+export { Menu } from '../../../node_modules/@deepseek-ai/dsh-client-ui-primitives/src/Menu.tsx'
+export { Modal } from '../../../node_modules/@deepseek-ai/dsh-client-ui-primitives/src/Modal.tsx'
+export { DisclosureRow } from '../../../node_modules/@deepseek-ai/dsh-client-ui-primitives/src/DisclosureRow.tsx'
+export { MarkdownText } from '../../../node_modules/@deepseek-ai/dsh-client-ui-primitives/src/markdown/MarkdownText.tsx'
+export { extractMarkdownPlainText } from '../../../node_modules/@deepseek-ai/dsh-client-ui-primitives/src/markdown/plain-text.ts'
+export { IconRefreshOutlineMedium, IconCloseOutlineMedium, IconChevronDownOutlineMedium, IconChevronLeftOutlineMedium, IconChevronRightOutlineMedium, IconPlusOutlineMedium, IconTrashOutlineMedium, IconChecklistOutlineMedium } from '../../../node_modules/@deepseek-ai/dsh-client-ui-primitives/src/icons/index.tsx'
+
+export { ICON_SYMBOLS } from '../../../node_modules/@deepseek-ai/dsh-client-ui-primitives/src/icons/index.tsx'
+
+export { focusWithoutRing, isMobileDevice } from '../../../node_modules/@deepseek-ai/dsh-client-ui-primitives/src/focus.ts'
+export { HoverCardGroup } from '../../../node_modules/@deepseek-ai/dsh-client-ui-primitives/src/HoverCardGroup.tsx'
+export { useDismissOnOutsidePointer } from '../../../node_modules/@deepseek-ai/dsh-client-ui-primitives/src/useDismissOnOutsidePointer.ts'
+export { Toast } from '../../../node_modules/@deepseek-ai/dsh-client-ui-primitives/src/Toast.tsx'
+export { QuotePreview, formatQuoteText } from '../../../node_modules/@deepseek-ai/dsh-client-ui-primitives/src/QuotePreview.tsx'
+export { ReferenceIconRegular } from '../../../node_modules/@deepseek-ai/dsh-client-ui-primitives/src/ReferenceIcon.tsx'
+export { IconTriangleRightFillRegular, IconWarningOutlineRegular } from '../../../node_modules/@deepseek-ai/dsh-client-ui-primitives/src/icons/index.tsx'
+export { modalSelector } from '../../../node_modules/@deepseek-ai/dsh-client-ui-primitives/src/useModalLayer.ts'
+export { MenuSurface } from '../../../node_modules/@deepseek-ai/dsh-client-ui-primitives/src/MenuSurface.tsx'
+export { useAnchoredMaxHeight } from '../../../node_modules/@deepseek-ai/dsh-client-ui-primitives/src/useAnchoredMaxHeight.ts'
+export { IconChevronRightOutlineRegular } from '../../../node_modules/@deepseek-ai/dsh-client-ui-primitives/src/icons/index.tsx'
+export { IconChevronUpOutlineMedium, IconInfoOutlineMedium, IconNewChatOutlineMedium } from '../../../node_modules/@deepseek-ai/dsh-client-ui-primitives/src/icons/index.tsx'
+
+export { StateDot } from '../../../node_modules/@deepseek-ai/dsh-client-ui-primitives/src/StateDot.tsx'

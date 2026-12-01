@@ -1,0 +1,51 @@
+{
+  "name": "agent-teams-workbench",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "author": "garyli24",
+  "license": "MIT",
+  "workspaces": [
+    "plugins/dsh-agent-teams"
+  ],
+  "scripts": {
+    "build:dsh": "npm run build:client --workspace @gary/dsh-agent-teams",
+    "check:dsh": "npm run typecheck --workspace @gary/dsh-agent-teams",
+    "test:dsh": "npm test --workspace @gary/dsh-agent-teams"
+  },
+  "devDependencies": {
+    "@deepseek-ai/dsh-app-boot": "0.2.3-alpha.2",
+    "@deepseek-ai/dsh-client-store": "0.2.3-alpha.2",
+    "@deepseek-ai/dsh-client-ui-chat": "0.2.3-alpha.2",
+    "@deepseek-ai/dsh-client-ui-layout": "0.2.3-alpha.2",
+    "@deepseek-ai/dsh-client-ui-theme": "0.2.3-alpha.2",
+    "@deepseek-ai/dsh-session-format-v3-to-v4": "0.2.3-alpha.2",
+    "@deepseek-ai/dsh-tool-executor-native": "0.2.3-alpha.2",
+    "@deepseek-ai/dsh-util-code-language": "0.2.3-alpha.2",
+    "@shikijs/langs": "^4.4.3",
+    "@tanstack/react-virtual": "^3.14.10",
+    "@types/mdast": "^4.0.4",
+    "anser": "^2.3.5",
+    "clsx": "^2.0.0",
+    "diff": "^9.0.0",
+    "immer": "10.1.1",
+    "katex": "^0.18.7",
+    "mdast-util-from-markdown": "^2.1.0",
+    "mdast-util-gfm": "^3.1.0",
+    "mdast-util-math": "^3.0.0",
+    "micromark-core-commonmark": "^2.0.3",
+    "micromark-extension-gfm": "^3.0.0",
+    "micromark-extension-math": "^3.1.0",
+    "micromark-factory-space": "^2.0.1",
+    "micromark-util-character": "^2.1.1",
+    "micromark-util-classify-character": "^2.0.1",
+    "micromark-util-decode-string": "^2.0.1",
+    "micromark-util-sanitize-uri": "^2.0.1",
+    "micromark-util-symbol": "^2.0.1",
+    "micromark-util-types": "^2.0.2",
+    "node": "24.22.3",
+    "shiki": "^4.4.3",
+    "simple-icons": "16.31.0",
+    "zustand": "~4.5.7"
+  }
+}

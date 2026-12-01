@@ -1,0 +1,641 @@
+{
+  "version": "0.1.28",
+  "surface": "localhost MCP Apps 模拟宿主，只读历史团队快照",
+  "viewport": {
+    "width": 1100,
+    "height": 800
+  },
+  "checks": {
+    "defaultDark": {
+      "tracks": [
+        {
+          "focused": false,
+          "muted": false,
+          "opacity": "0.42"
+        },
+        {
+          "focused": false,
+          "muted": false,
+          "opacity": "0.42"
+        },
+        {
+          "focused": false,
+          "muted": false,
+          "opacity": "0.42"
+        },
+        {
+          "focused": false,
+          "muted": false,
+          "opacity": "0.42"
+        },
+        {
+          "focused": false,
+          "muted": false,
+          "opacity": "0.42"
+        },
+        {
+          "focused": false,
+          "muted": false,
+          "opacity": "0.42"
+        },
+        {
+          "focused": false,
+          "muted": false,
+          "opacity": "0.42"
+        }
+      ],
+      "relations": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "labels": [
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": false,
+          "opacity": "0.55"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": false,
+          "opacity": "0.55"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": false,
+          "opacity": "0.55"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": false,
+          "opacity": "0.55"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": false,
+          "opacity": "0.55"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": false,
+          "opacity": "0.55"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": false,
+          "opacity": "0.55"
+        }
+      ]
+    },
+    "hoverDark": {
+      "tracks": [
+        {
+          "focused": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": "true",
+          "muted": false,
+          "opacity": "1"
+        },
+        {
+          "focused": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": false,
+          "muted": "true",
+          "opacity": "0.18"
+        }
+      ],
+      "relations": [
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16"
+      ],
+      "labels": [
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": "true",
+          "keyboard": false,
+          "muted": false,
+          "opacity": "1"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": "true",
+          "opacity": "0.18"
+        }
+      ]
+    },
+    "restoredDark": {
+      "tracks": [
+        {
+          "focused": false,
+          "muted": false,
+          "opacity": "0.42"
+        },
+        {
+          "focused": false,
+          "muted": false,
+          "opacity": "0.42"
+        },
+        {
+          "focused": false,
+          "muted": false,
+          "opacity": "0.42"
+        },
+        {
+          "focused": false,
+          "muted": false,
+          "opacity": "0.42"
+        },
+        {
+          "focused": false,
+          "muted": false,
+          "opacity": "0.42"
+        },
+        {
+          "focused": false,
+          "muted": false,
+          "opacity": "0.42"
+        },
+        {
+          "focused": false,
+          "muted": false,
+          "opacity": "0.42"
+        }
+      ],
+      "relations": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "labels": [
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": false,
+          "opacity": "0.55"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": false,
+          "opacity": "0.55"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": false,
+          "opacity": "0.55"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": false,
+          "opacity": "0.55"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": false,
+          "opacity": "0.55"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": false,
+          "opacity": "0.55"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": false,
+          "opacity": "0.55"
+        }
+      ]
+    },
+    "focusDark": {
+      "tracks": [
+        {
+          "focused": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": "true",
+          "muted": false,
+          "opacity": "1"
+        },
+        {
+          "focused": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": false,
+          "muted": "true",
+          "opacity": "0.18"
+        }
+      ],
+      "relations": [
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16"
+      ],
+      "labels": [
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": "true",
+          "keyboard": true,
+          "muted": false,
+          "opacity": "1"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": "true",
+          "opacity": "0.18"
+        }
+      ]
+    },
+    "defaultLight": {
+      "tracks": [
+        {
+          "focused": false,
+          "muted": false,
+          "opacity": "0.42"
+        },
+        {
+          "focused": false,
+          "muted": false,
+          "opacity": "0.42"
+        },
+        {
+          "focused": false,
+          "muted": false,
+          "opacity": "0.42"
+        },
+        {
+          "focused": false,
+          "muted": false,
+          "opacity": "0.42"
+        },
+        {
+          "focused": false,
+          "muted": false,
+          "opacity": "0.42"
+        },
+        {
+          "focused": false,
+          "muted": false,
+          "opacity": "0.42"
+        },
+        {
+          "focused": false,
+          "muted": false,
+          "opacity": "0.42"
+        }
+      ],
+      "relations": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "labels": [
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": false,
+          "opacity": "0.55"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": false,
+          "opacity": "0.55"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": false,
+          "opacity": "0.55"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": false,
+          "opacity": "0.55"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": false,
+          "opacity": "0.55"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": false,
+          "opacity": "0.55"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": false,
+          "opacity": "0.55"
+        }
+      ]
+    },
+    "hoverLight": {
+      "tracks": [
+        {
+          "focused": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": "true",
+          "muted": false,
+          "opacity": "1"
+        },
+        {
+          "focused": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": false,
+          "muted": "true",
+          "opacity": "0.18"
+        }
+      ],
+      "relations": [
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16",
+        "0.16"
+      ],
+      "labels": [
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": "true",
+          "keyboard": false,
+          "muted": false,
+          "opacity": "1"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": "true",
+          "opacity": "0.18"
+        },
+        {
+          "focused": false,
+          "keyboard": false,
+          "muted": "true",
+          "opacity": "0.18"
+        }
+      ]
+    },
+    "geometry": [
+      {
+        "d": "M 248 772 L 323 772 Q 329 772 329 778 L 329 1650 Q 329 1656 335 1656 L 436 1656",
+        "edge": "message:01a13822-3ff6-7630-b630-84bb425502ab:01a1393e-4b0d-7682-99fc-51ef7ed1ee5e"
+      },
+      {
+        "d": "M 248 772 L 323 772 Q 329 772 329 778 L 329 1406 Q 329 1412 335 1412 L 436 1412",
+        "edge": "message:01a13822-3ff6-7630-b630-84bb425502ab:01a1393e-11e2-71c0-a8bf-f2ffd61f3265"
+      },
+      {
+        "d": "M 248 772 L 323 772 Q 329 772 329 778 L 329 1208 Q 329 1214 335 1214 L 436 1214",
+        "edge": "message:01a13822-3ff6-7630-b630-84bb425502ab:01a138eb-89cd-7743-a6c5-dad1aaa469d2"
+      },
+      {
+        "d": "M 248 772 L 323 772 Q 329 772 329 778 L 329 964 Q 329 970 335 970 L 436 970",
+        "edge": "message:01a13822-3ff6-7630-b630-84bb425502ab:01a1384f-00a7-7393-84f5-755509ad082b"
+      },
+      {
+        "d": "M 248 772 L 323 772 Q 329 772 329 766 L 329 534 Q 329 528 335 528 L 436 528",
+        "edge": "message:01a13822-3ff6-7630-b630-84bb425502ab:01a1384b-6098-7c33-88d4-6adaecfa4483"
+      },
+      {
+        "d": "M 248 772 L 323 772 Q 329 772 329 766 L 329 344 Q 329 338 335 338 L 436 338",
+        "edge": "message:01a13822-3ff6-7630-b630-84bb425502ab:01a1384b-186c-7a20-bd49-be51fe5bda64"
+      },
+      {
+        "d": "M 248 772 L 323 772 Q 329 772 329 766 L 329 154 Q 329 148 335 148 L 436 148",
+        "edge": "message:01a13822-3ff6-7630-b630-84bb425502ab:01a13823-708e-7f43-9336-f3f0ab42b27b"
+      }
+    ],
+    "readByKeyboard": true
+  }
+}

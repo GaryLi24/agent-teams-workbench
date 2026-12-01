@@ -1,0 +1,77 @@
+[
+  {
+    "align": "baseline",
+    "arrow": {
+      "centerY": -4065.34375,
+      "height": 14
+    },
+    "avatar": {
+      "centerY": -4065.34375,
+      "height": 22
+    },
+    "name": {
+      "centerY": -4062.84375,
+      "height": 18
+    }
+  },
+  {
+    "align": "baseline",
+    "arrow": {
+      "centerY": -3254.34375,
+      "height": 14
+    },
+    "avatar": {
+      "centerY": -3254.34375,
+      "height": 22
+    },
+    "name": {
+      "centerY": -3251.84375,
+      "height": 18
+    }
+  },
+  {
+    "align": "baseline",
+    "arrow": {
+      "centerY": -2534.84375,
+      "height": 14
+    },
+    "avatar": {
+      "centerY": -2534.84375,
+      "height": 22
+    },
+    "name": {
+      "centerY": -2532.34375,
+      "height": 18
+    }
+  },
+  {
+    "align": "baseline",
+    "arrow": {
+      "centerY": -16.59375,
+      "height": 14
+    },
+    "avatar": {
+      "centerY": -16.59375,
+      "height": 22
+    },
+    "name": {
+      "centerY": -14.09375,
+      "height": 18
+    }
+  },
+  {
+    "align": "baseline",
+    "arrow": {
+      "centerY": 523.03125,
+      "height": 14
+    },
+    "avatar": {
+      "centerY": 523.03125,
+      "height": 22
+    },
+    "name": {
+      "centerY": 525.53125,
+      "height": 18
+    }
+  }
+]

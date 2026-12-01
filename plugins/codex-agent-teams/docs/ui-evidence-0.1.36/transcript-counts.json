@@ -1,0 +1,10 @@
+{
+  "events": 125,
+  "activities": 59,
+  "tools": 53,
+  "messages": 6,
+  "withSummary": 29,
+  "withOutput": 19,
+  "turns": 3,
+  "warnings": []
+}

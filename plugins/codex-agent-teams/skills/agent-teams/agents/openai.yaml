@@ -1,0 +1,6 @@
+interface:
+  display_name: "agent-teams"
+  short_description: "查看原生团队关系、执行过程、计划与通信"
+  icon_small: "./assets/logo.svg"
+  icon_large: "./assets/logo.svg"
+  default_prompt: "打开当前对话的 Agent Teams 可视化工作台，按原任务继续执行。"

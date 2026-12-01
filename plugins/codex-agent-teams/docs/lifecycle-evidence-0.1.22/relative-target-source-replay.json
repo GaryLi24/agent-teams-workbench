@@ -1,0 +1,34 @@
+{
+  "source": "source-replay-of-readonly-real-events",
+  "installedVersion": "0.1.22-unmodified",
+  "warnings": [],
+  "messages": [
+    {
+      "id": "01a13822-3ff6-7630-b630-84bb425502ab:call_a246140f72f24b58816c330e03be920d",
+      "sender": "01a13822-3ff6-7630-b630-84bb425502ab",
+      "target": "01a138eb-89cd-7743-a6c5-dad1aaa469d2",
+      "targetLabel": "lifecycle_tester",
+      "tool": "followup_task",
+      "bodyUnavailable": "encrypted",
+      "outcome": "调用已返回 · 送达未确认"
+    },
+    {
+      "id": "01a13822-3ff6-7630-b630-84bb425502ab:call_eba3ed9edcb24df48ad23a32e0911e2b",
+      "sender": "01a13822-3ff6-7630-b630-84bb425502ab",
+      "target": "01a138eb-89cd-7743-a6c5-dad1aaa469d2",
+      "targetLabel": "lifecycle_tester",
+      "tool": "send_message",
+      "bodyUnavailable": "encrypted",
+      "outcome": "调用已返回 · 送达未确认"
+    },
+    {
+      "id": "01a13822-3ff6-7630-b630-84bb425502ab:call_6409a0b11b8b44ff8589e39d74f8bad0",
+      "sender": "01a13822-3ff6-7630-b630-84bb425502ab",
+      "target": "01a1384b-6098-7c33-88d4-6adaecfa4483",
+      "targetLabel": "developer",
+      "tool": "send_message",
+      "bodyUnavailable": "encrypted",
+      "outcome": "调用已返回 · 送达未确认"
+    }
+  ]
+}

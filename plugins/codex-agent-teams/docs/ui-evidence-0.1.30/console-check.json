@@ -1,0 +1,11 @@
+{
+  "initialPageLog": {
+    "message": "MutationObserver observe parameter is not Node",
+    "at": "2026-10-15T02:32:33.892Z",
+    "source": "尚未定位；历史0.1.26也记录过同类现象"
+  },
+  "reloadAndReferenceAndDetails": {
+    "runtimeExceptionEvents": 0
+  },
+  "claim": "不声称首次页面零异常，也不将其归因为插件或工具"
+}

@@ -1,0 +1,217 @@
+{
+  "installedVersion": "0.1.22",
+  "sessionId": "01a13822-3ff6-7630-b630-84bb425502ab",
+  "observedAt": 1791957592014,
+  "recovery": {
+    "compactionId": "hook:e855391a-61c1-4b60-b269-ac5fc9e71f37",
+    "at": 1791957022680,
+    "pending": false,
+    "confirmedAt": 1791957098789
+  },
+  "members": [
+    {
+      "id": "01a13822-3ff6-7630-b630-84bb425502ab",
+      "path": "",
+      "state": "running",
+      "source": "hook"
+    },
+    {
+      "id": "01a138eb-89cd-7743-a6c5-dad1aaa469d2",
+      "path": "/root/lifecycle_tester",
+      "state": "completed",
+      "source": "hook"
+    }
+  ],
+  "messages": [
+    {
+      "id": "01a13822-3ff6-7630-b630-84bb425502ab:call_bb46f8b700aa43ec9c25ee128f70c077",
+      "sender": "01a13822-3ff6-7630-b630-84bb425502ab",
+      "target": "01a138eb-89cd-7743-a6c5-dad1aaa469d2",
+      "targetLabel": "/root/lifecycle_tester",
+      "tool": "spawn_agent",
+      "workId": "collaboration-lifecycle-022",
+      "bodySource": "sender-record",
+      "readable": true,
+      "outcome": "调用已返回"
+    },
+    {
+      "id": "01a13822-3ff6-7630-b630-84bb425502ab:call_a246140f72f24b58816c330e03be920d",
+      "sender": "01a13822-3ff6-7630-b630-84bb425502ab",
+      "target": "",
+      "targetLabel": "lifecycle_tester",
+      "tool": "followup_task",
+      "readable": false,
+      "outcome": "调用已返回 · 送达未确认",
+      "unavailableReason": "encrypted"
+    },
+    {
+      "id": "01a13822-3ff6-7630-b630-84bb425502ab:call_eba3ed9edcb24df48ad23a32e0911e2b",
+      "sender": "01a13822-3ff6-7630-b630-84bb425502ab",
+      "target": "",
+      "targetLabel": "lifecycle_tester",
+      "tool": "send_message",
+      "readable": false,
+      "outcome": "调用已返回 · 送达未确认",
+      "unavailableReason": "encrypted"
+    },
+    {
+      "id": "01a13822-3ff6-7630-b630-84bb425502ab:call_bed10f54afd04fc49b77e56f93143630",
+      "sender": "01a13822-3ff6-7630-b630-84bb425502ab",
+      "target": "01a138eb-89cd-7743-a6c5-dad1aaa469d2",
+      "targetLabel": "/root/lifecycle_tester",
+      "tool": "followup_task",
+      "workId": "lifecycle-scenarios-022",
+      "bodySource": "sender-record",
+      "readable": true,
+      "outcome": "调用已返回 · 送达未确认"
+    },
+    {
+      "id": "01a13822-3ff6-7630-b630-84bb425502ab:call_9adb098c483843e1b9f8b5b1effdce6e",
+      "sender": "01a13822-3ff6-7630-b630-84bb425502ab",
+      "target": "01a138eb-89cd-7743-a6c5-dad1aaa469d2",
+      "targetLabel": "/root/lifecycle_tester",
+      "tool": "followup_task",
+      "workId": "lifecycle-scenarios-022",
+      "bodySource": "sender-record",
+      "readable": true,
+      "outcome": "调用已返回 · 送达未确认"
+    },
+    {
+      "id": "01a13822-3ff6-7630-b630-84bb425502ab:call_afb00466a5664155b4f4da21e960f806",
+      "sender": "01a13822-3ff6-7630-b630-84bb425502ab",
+      "target": "01a138eb-89cd-7743-a6c5-dad1aaa469d2",
+      "targetLabel": "/root/lifecycle_tester",
+      "tool": "followup_task",
+      "workId": "lifecycle-control-022",
+      "bodySource": "sender-record",
+      "readable": true,
+      "outcome": "调用已返回 · 送达未确认"
+    },
+    {
+      "id": "01a13822-3ff6-7630-b630-84bb425502ab:call_21f4c609599e46aebc43dc8eeb8b898a",
+      "sender": "01a13822-3ff6-7630-b630-84bb425502ab",
+      "target": "01a138eb-89cd-7743-a6c5-dad1aaa469d2",
+      "targetLabel": "/root/lifecycle_tester",
+      "tool": "interrupt_agent",
+      "readable": false,
+      "outcome": "调用已返回"
+    },
+    {
+      "id": "01a13822-3ff6-7630-b630-84bb425502ab:call_022fbe7f7ad54bfba4ad516e6624687c",
+      "sender": "01a13822-3ff6-7630-b630-84bb425502ab",
+      "target": "01a138eb-89cd-7743-a6c5-dad1aaa469d2",
+      "targetLabel": "/root/lifecycle_tester",
+      "tool": "followup_task",
+      "workId": "lifecycle-control-022",
+      "bodySource": "sender-record",
+      "readable": true,
+      "outcome": "调用已返回 · 送达未确认"
+    },
+    {
+      "id": "01a13822-3ff6-7630-b630-84bb425502ab:call_4a62969e37da487e902d129f4fda5a8f",
+      "sender": "01a13822-3ff6-7630-b630-84bb425502ab",
+      "target": "01a138eb-89cd-7743-a6c5-dad1aaa469d2",
+      "targetLabel": "/root/lifecycle_tester",
+      "tool": "send_message",
+      "workId": "lifecycle-control-022",
+      "bodySource": "sender-record",
+      "readable": true,
+      "outcome": "调用已返回 · 送达未确认"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "lifecycle-audit-022",
+      "ownerId": "01a138eb-89cd-7743-a6c5-dad1aaa469d2",
+      "revision": 4,
+      "status": "completed",
+      "acceptanceStatus": "passed",
+      "acceptanceRevision": 4,
+      "result": "完成任务生命周期审计：确认成员本轮结束、插件工作记录completed、独立验收passed三层分离；确认结果/证据/任务范围变化会使旧验收失效；确认旧completed工作不能直接代表新任务；确认执行中补充要求需写入约束并重新核对revision。报告同时列出当前源码支持、部分真实协作证据与尚未完成的宿主真实流程验收，并在开头给出暂不完整交付判断。",
+      "evidenceRefs": [
+        {
+          "kind": "file",
+          "reference": "docs/lifecycle-worker-audit.md",
+          "note": "本轮生命周期审计报告，新增交付判断及源码规则/真实协作证据/未验证场景对照表"
+        },
+        {
+          "kind": "verification",
+          "reference": "get_team_snapshot:01a13822-3ff6-7630-b630-84bb425502ab:lifecycle-audit-022:revision-2",
+          "note": "核对本工作最新revision、主控补充约束、根团队快照及本轮调用观测"
+        }
+      ]
+    },
+    {
+      "id": "lifecycle-scenarios-022",
+      "ownerId": "01a138eb-89cd-7743-a6c5-dad1aaa469d2",
+      "revision": 4,
+      "status": "completed",
+      "acceptanceStatus": "passed",
+      "acceptanceRevision": 4,
+      "result": "完成阶段一和阶段二：设计16个开发者生命周期场景，并补充定向验证证据。真实/代码证据覆盖同一成员完成旧工作后承接新workId、阶段本轮结束与任务未完成分离、canonical followup原文关联、执行中纠正范围保留，以及续作测试2/2通过和工作台入口测试1/1通过（均退出码0）。文档明确取消、换任务、验收失败返工、成员不可用、重启/压缩全链路仍未完成，不能宣称所有场景通过。",
+      "evidenceRefs": [
+        {
+          "kind": "file",
+          "reference": "docs/lifecycle-worker-scenarios.md",
+          "note": "完整场景矩阵和阶段二证据，明确交付含义与未完成端到端链路"
+        },
+        {
+          "kind": "verification",
+          "reference": "node --test tests/continuation.test.mjs",
+          "note": "退出码0，2项通过，0失败"
+        },
+        {
+          "kind": "verification",
+          "reference": "node --test tests/workbench-entry.test.mjs",
+          "note": "退出码0，1项通过，0失败"
+        },
+        {
+          "kind": "verification",
+          "reference": "MCP Apps工作台观察：负责人本轮已结束，任务记录仍未完成",
+          "note": "主控提供的真实界面事实，证明成员本轮与任务状态分离"
+        },
+        {
+          "kind": "verification",
+          "reference": "当前根团队快照 sessionId=01a13822-3ff6-7630-b630-84bb425502ab，workId=lifecycle-scenarios-022",
+          "note": "确认同一ownerId复用、新workId独立记录及阶段二交付"
+        }
+      ]
+    },
+    {
+      "id": "lifecycle-control-022",
+      "ownerId": "01a138eb-89cd-7743-a6c5-dad1aaa469d2",
+      "revision": 7,
+      "status": "completed",
+      "acceptanceStatus": "passed",
+      "acceptanceRevision": 7,
+      "result": "完成版本/打包合同只读盘点：package.json、package-lock、plugin manifest、events VERSION/转录版本、MCP App版本、package脚本复制与校验范围、INSTALL和VALIDATION限制均已按实际路径记录。显式中断后工作记录保留目标、阻断、结果未登记和验收pending；恢复后同一ownerId和workId继续原盘点。报告明确主控提供的UI中断事实不是本成员独立观察，且不能推导完整插件交付通过。",
+      "evidenceRefs": [
+        {
+          "kind": "file",
+          "reference": "docs/lifecycle-worker-control.md",
+          "note": "版本/打包合同和中断恢复控制报告，逐项列出实际路径与行号依据"
+        },
+        {
+          "kind": "verification",
+          "reference": "lifecycle-control-022 revision 3 snapshot",
+          "note": "恢复后核对同一ownerId、原workId、原目标与只读约束，并继续从未完成盘点处恢复"
+        },
+        {
+          "kind": "verification",
+          "reference": "interrupt_agent call_21f4c609599e46aebc43dc8eeb8b898a",
+          "note": "主控提供的原生中断调用记录；结合成员列表interrupted和工作台截图记录中断事实"
+        },
+        {
+          "kind": "verification",
+          "reference": "interrupted-work-blocked.jpg",
+          "note": "主控提供的真实工作台截图，显示中断/受阻/未登记结果/pending验收；不是本成员独立UI观察"
+        },
+        {
+          "kind": "file",
+          "reference": "docs/lifecycle-evidence-0.1.22/resumed-work-active.jpg",
+          "note": "主控实际工作台恢复运行截图；新增具体证据后重新独立验收"
+        }
+      ]
+    }
+  ]
+}

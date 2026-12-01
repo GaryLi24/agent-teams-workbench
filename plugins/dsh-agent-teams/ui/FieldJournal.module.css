@@ -1,0 +1,37 @@
+.journal { padding: 0 14px 14px; color: var(--team-ink); }
+.journal > header { display: flex; gap: 12px; min-height: 28px; align-items: center; justify-content: space-between; }
+.journal > header .caption { margin: 0; }
+.journal > header > button { margin-left: auto; }
+.journal button, .sources button { font: inherit; color: var(--team-secondary); cursor: pointer; border: 0; background: transparent; padding: 5px 0; }
+.journal button:hover, .sources button:hover { color: var(--team-accent); }
+.caption, .stamp { color: var(--team-muted); font-size: 12px; }
+.entry { margin: 6px 0 0; padding: 6px 0; border: 0; }
+.entry > header { display: flex; gap: 12px; align-items: center; font-size: 12px; color: var(--team-muted); }
+.entry > header strong { flex: none; display: inline-flex; align-items: center; gap: 4px; margin-left: auto; color: var(--team-secondary); font-weight: 500; }
+.entry > header strong::before { content: ''; width: 5px; height: 5px; border-radius: 50%; background: var(--team-sage); }
+.taskOwner { display: inline-flex; align-items: center; gap: 7px; min-width: 0; overflow-wrap: anywhere; color: var(--team-ink); font-size: 14px; font-weight: 650; }
+.taskOwner[data-agent-owner]::before { content: ''; flex: 0 0 8px; height: 8px; border-radius: 50%; background: var(--agent-dark); box-shadow: inset 0 0 0 1px #26332955; }
+.entry[data-status='pending'] > header strong { color: var(--team-secondary); }
+.entry[data-status='pending'] > header strong::before { background: var(--team-warning); }
+.entry .taskTitle { display: block; font-size: 16px; font-weight: 600; text-align: left; color: var(--team-ink); padding: 6px 0 2px; }
+.reading { font-size: 14px; line-height: 1.75; overflow-wrap: anywhere; }
+.reading p { margin: 6px 0 12px; }
+.reading dl { margin: 0; }
+.reading dl > div { margin: 10px 0; }
+.reading dt { font-size: 12px; color: var(--team-muted); }
+.reading dd { margin: 2px 0 0; color: var(--team-secondary); }
+.entry .reading p { margin: 4px 0 6px; }
+.entry .reading dl > div { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 8px; margin: 6px 0; }
+.entry .reading dd { margin: 0; }
+.reading [data-kind='blocker'] dd { color: var(--team-secondary); }
+.reading details { color: var(--team-muted); font-size: 12px; }
+.reading summary { cursor: pointer; }
+.sources { display: flex; gap: 14px; padding-top: 6px; }
+.dependency { display: inline-flex; align-items: center; gap: 4px; color: var(--team-secondary); font-size: 12px; }
+.dependency::before { content: ''; width: 5px; height: 5px; border-radius: 50%; background: var(--team-warning); }
+.stamp { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px 20px; border: 0; }
+.briefNote { flex-basis: 100%; margin: 0; color: var(--team-muted); font-size: 12px; overflow-wrap: anywhere; }
+.journal button:focus-visible, .sources button:focus-visible { outline: 2px solid var(--team-accent); outline-offset: 3px; }
+
+.compactStamp { display: flex; flex: none; align-items: center; gap: 4px; margin-left: auto; font-size: 12px; color: var(--team-muted); }
+.compactStamp > span { white-space: nowrap; }

@@ -1,0 +1,13 @@
+node_modules/
+.DS_Store
+dist/
+release/
+*.tgz
+*.zip
+.env
+.env.*
+
+# 历史人工验收截图保留在本机，公共文档只使用新采集的模拟场景。
+plugins/codex-agent-teams/docs/**/*.png
+plugins/codex-agent-teams/docs/**/*.jpg
+plugins/codex-agent-teams/docs/**/*.jpeg

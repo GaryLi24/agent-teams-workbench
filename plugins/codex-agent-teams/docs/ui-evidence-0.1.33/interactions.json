@@ -1,0 +1,47 @@
+{
+  "surface": "本地 MCP Apps 隔离预览，非实际 Codex 宿主验收",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "sourceSessions": [
+    "01a139ca-2898-7ec1-a9be-83da9d96cc11",
+    "01a13822-3ff6-7630-b630-84bb425502ab"
+  ],
+  "defaultFolds": [
+    {
+      "label": "任务要求",
+      "open": false
+    },
+    {
+      "label": "验证与证据",
+      "open": false
+    },
+    {
+      "label": "相关活动1 条通讯",
+      "open": false
+    },
+    {
+      "label": "记录信息",
+      "open": false
+    }
+  ],
+  "completedResultBeforeGoal": true,
+  "evidenceKeyboardEnter": true,
+  "evidenceRefreshKeptOpen": true,
+  "activityHasExactTaskMessage": true,
+  "blockedAndNextBeforeGoal": true,
+  "longResult": {
+    "observedCharacters": 1032,
+    "expandedCharacters": 1032,
+    "refreshKeptExpanded": true,
+    "keyboardCollapse": true
+  },
+  "reference": {
+    "draft": "原有草稿 @task:test-files ",
+    "target": "active",
+    "send": false,
+    "successNoticeCount": 0
+  },
+  "console": []
+}

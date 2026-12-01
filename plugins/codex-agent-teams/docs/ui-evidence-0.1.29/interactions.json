@@ -1,0 +1,39 @@
+{
+  "scope": "隔离本地MCP Apps模拟宿主，非Codex安装验收",
+  "history": {
+    "before": {
+      "height": 587,
+      "top": 8864,
+      "total": 11611
+    },
+    "afterNew": {
+      "height": 587,
+      "newBadge": "1 条新通讯 · 回到最新",
+      "top": 8864,
+      "total": 11720
+    },
+    "afterHidden": {
+      "height": 587,
+      "newBadge": "2 条新通讯 · 回到最新",
+      "top": 8864,
+      "total": 11829
+    },
+    "afterJump": {
+      "bottom": 11242,
+      "newBadge": null,
+      "top": 11242.5
+    }
+  },
+  "originalRows": 73,
+  "filteredSender": "Wegener",
+  "filteredRows": 5,
+  "combinedEmpty": true,
+  "clearRestores": true,
+  "keyboardReader": true,
+  "readerCloseRestoresFocus": true,
+  "nativeMention": {
+    "verified": false,
+    "reason": "Computer Use safety policy rejected access to com.openai.codex"
+  },
+  "noCustomComposer": true
+}

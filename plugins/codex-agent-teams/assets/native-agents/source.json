@@ -1,0 +1,371 @@
+{
+  "author": "garyli24",
+  "license": "MIT",
+  "generator": "scripts/generate-avatars.py",
+  "palette": [
+    {
+      "index": 0,
+      "light": {
+        "file": "00-light.svg",
+        "sha256": "80a3a6d1bb72a871bb49e8e66830c7492b3a67b47ef63507394a3347e0902a8e",
+        "color": "#994343"
+      },
+      "dark": {
+        "file": "00-dark.svg",
+        "sha256": "b83b87943053b8a77e8b2e40573f98847762f7f2dcf57ba47f4decb5d2e69632",
+        "color": "#e86666"
+      }
+    },
+    {
+      "index": 1,
+      "light": {
+        "file": "01-light.svg",
+        "sha256": "09b94427246f4bc0ad7f14e03a76135472f32e8117e67eece5b0471d39df7aef",
+        "color": "#435c99"
+      },
+      "dark": {
+        "file": "01-dark.svg",
+        "sha256": "7fa8ccf3d35b7c3a07440d94e6c05542eb36e17279e2d323fea6d86ad83d4775",
+        "color": "#668ce8"
+      }
+    },
+    {
+      "index": 2,
+      "light": {
+        "file": "02-light.svg",
+        "sha256": "599efc2913d346c793dfd416642e21da894e7381b86cc998e7c6e8a29be03fb1",
+        "color": "#759943"
+      },
+      "dark": {
+        "file": "02-dark.svg",
+        "sha256": "2580ee01bd925030e83abcd9e4987349ac7acfb7224c61117a14188e648c4cf6",
+        "color": "#b1e866"
+      }
+    },
+    {
+      "index": 3,
+      "light": {
+        "file": "03-light.svg",
+        "sha256": "91fb78d01221c8c926a0b46c383ccc3fd049ef02811d81cd683f75d35f0aab53",
+        "color": "#99438e"
+      },
+      "dark": {
+        "file": "03-dark.svg",
+        "sha256": "d4b361923269586f8913000bdca313447edcfdb9ee0157a08e75e726fbe8e2da",
+        "color": "#e866d7"
+      }
+    },
+    {
+      "index": 4,
+      "light": {
+        "file": "04-light.svg",
+        "sha256": "ea66c6e319c41364b26df980a77af34c2bd3bddd39cb5cff4fe314db93191e61",
+        "color": "#43998a"
+      },
+      "dark": {
+        "file": "04-dark.svg",
+        "sha256": "1362a58c4a3ef779234f4a72682ababfb4d4c79712d232a362e7eb5a6e776915",
+        "color": "#66e8d2"
+      }
+    },
+    {
+      "index": 5,
+      "light": {
+        "file": "05-light.svg",
+        "sha256": "58c29a4f1912b9330ba5737abffa7378aac7271dfdb2502c5464624885ffc6ae",
+        "color": "#997143"
+      },
+      "dark": {
+        "file": "05-dark.svg",
+        "sha256": "afb9fe9bbfb6aef5e3b714b8c1470749705f0d8a18718f74c5432bfe6d12752f",
+        "color": "#e8ac66"
+      }
+    },
+    {
+      "index": 6,
+      "light": {
+        "file": "06-light.svg",
+        "sha256": "9fe563f90feacf9a208bcf81bb564ff42e307e11faf0f4726b212d39ce18b4c5",
+        "color": "#584399"
+      },
+      "dark": {
+        "file": "06-dark.svg",
+        "sha256": "c2bb150053145cc71b762ba9c7ec9da1211634cf6b199a15088db6e9b6ab1c7a",
+        "color": "#8666e8"
+      }
+    },
+    {
+      "index": 7,
+      "light": {
+        "file": "07-light.svg",
+        "sha256": "383b1bc651f44cb977ddac384115ffe21e4f137962e5df2e242868a4c1229da4",
+        "color": "#469943"
+      },
+      "dark": {
+        "file": "07-dark.svg",
+        "sha256": "454f0a9c6c8f8796b204ab0109f41fcdd511bd2207e72e7e24e21357c8f8bf77",
+        "color": "#6be866"
+      }
+    },
+    {
+      "index": 8,
+      "light": {
+        "file": "08-light.svg",
+        "sha256": "04a075dbed1aec2328cf34cb22a53ff561434493743c928d6cb103dd960224a0",
+        "color": "#99435f"
+      },
+      "dark": {
+        "file": "08-dark.svg",
+        "sha256": "9929e4cf3bee818985a8023956b5570d19b4067f5316ba86b5e1b9159757ea91",
+        "color": "#e86691"
+      }
+    },
+    {
+      "index": 9,
+      "light": {
+        "file": "09-light.svg",
+        "sha256": "cab66f18e0f30bb69d07b2ec84403721754fe6bf8f168a7656ae228130082f39",
+        "color": "#437899"
+      },
+      "dark": {
+        "file": "09-dark.svg",
+        "sha256": "194e83623517713ecd489769a6486bc294ad755e7bc1e4862d5c25689be78475",
+        "color": "#66b7e8"
+      }
+    },
+    {
+      "index": 10,
+      "light": {
+        "file": "10-light.svg",
+        "sha256": "583b44a408e28d76bcb7372d851038ad8d6cc3b06d5f338f441ebcda5d544180",
+        "color": "#919943"
+      },
+      "dark": {
+        "file": "10-dark.svg",
+        "sha256": "2d6b6708a99bb419757b3340a3b7926cccdeb568ca38e0c925c215ba2a6e4832",
+        "color": "#dde866"
+      }
+    },
+    {
+      "index": 11,
+      "light": {
+        "file": "11-light.svg",
+        "sha256": "2566bf1eed96457885c284b56838c137c18fbc5caa6269bd270fcc3951c1667d",
+        "color": "#874399"
+      },
+      "dark": {
+        "file": "11-dark.svg",
+        "sha256": "daf9440ade6731a13f9dd0d06668ae0e85c323403660f80df3bf05c570fe6d5c",
+        "color": "#cc66e8"
+      }
+    },
+    {
+      "index": 12,
+      "light": {
+        "file": "12-light.svg",
+        "sha256": "9c9b0398762e5d0838da0e19def2a4d9716c79f753a531d8c48348088ad0ad73",
+        "color": "#43996e"
+      },
+      "dark": {
+        "file": "12-dark.svg",
+        "sha256": "449692a4e00adba29179890c7e314cfce21692eda4aaea27147dc9ecc4a792b8",
+        "color": "#66e8a6"
+      }
+    },
+    {
+      "index": 13,
+      "light": {
+        "file": "13-light.svg",
+        "sha256": "c8124453f9d99b6f67c66b5dab68ab3b6d7b42ef30734ab057c6d10f724d8c5b",
+        "color": "#995543"
+      },
+      "dark": {
+        "file": "13-dark.svg",
+        "sha256": "404d75165b33c59380b9ce1efa9d07c743825e718daa89e3b7cef5ed15b165c8",
+        "color": "#e88066"
+      }
+    },
+    {
+      "index": 14,
+      "light": {
+        "file": "14-light.svg",
+        "sha256": "8c60a8bed64b8637af7efcb710e78da088e32ee3a35d47f29ef1fcbe1cfc65ea",
+        "color": "#434a99"
+      },
+      "dark": {
+        "file": "14-dark.svg",
+        "sha256": "62b6cb432bc5b51f69b71969432a6d459fb7c75b38b807caf860fbe53deba400",
+        "color": "#6671e8"
+      }
+    },
+    {
+      "index": 15,
+      "light": {
+        "file": "15-light.svg",
+        "sha256": "6a553f83a36590541ee86306f6e978e693c481ad2bf12384e6258b14456148fc",
+        "color": "#639943"
+      },
+      "dark": {
+        "file": "15-dark.svg",
+        "sha256": "bbc4940c5a19b195626ba14baaef9edb718392c81b6142795808d82c3d712aa6",
+        "color": "#97e866"
+      }
+    },
+    {
+      "index": 16,
+      "light": {
+        "file": "16-light.svg",
+        "sha256": "fe191c56133fc1efd02611f60c55d2a37d1d60d5973b8b6ac55b98ec6d94f83e",
+        "color": "#99437c"
+      },
+      "dark": {
+        "file": "16-dark.svg",
+        "sha256": "56dec099564fc9a972f3b96df06ba582cb624fb2bb7003873cd4a04f4346390b",
+        "color": "#e866bd"
+      }
+    },
+    {
+      "index": 17,
+      "light": {
+        "file": "17-light.svg",
+        "sha256": "0f84853a7b406a68a9a6502ed30be3d0d73ef876f80486137f4ecc35951d74ef",
+        "color": "#439599"
+      },
+      "dark": {
+        "file": "17-dark.svg",
+        "sha256": "9a3be3d0ede1844608b170ae5d408d1b12f904c4f39063c27da23632d9a83be2",
+        "color": "#66e2e8"
+      }
+    },
+    {
+      "index": 18,
+      "light": {
+        "file": "18-light.svg",
+        "sha256": "33a239d0e1ead52efa33d722d30f24afec6c0e6f16839452d81b593e99462057",
+        "color": "#998343"
+      },
+      "dark": {
+        "file": "18-dark.svg",
+        "sha256": "ed88bfbf3269f9075f202b2586dd79c3f9dab439b927d8567f7d02fee54dd807",
+        "color": "#e8c766"
+      }
+    },
+    {
+      "index": 19,
+      "light": {
+        "file": "19-light.svg",
+        "sha256": "b3c0d96458bf1b83e53633bf9c22b7cb2f62e6c35980228c024ba0dfac4b649f",
+        "color": "#6a4399"
+      },
+      "dark": {
+        "file": "19-dark.svg",
+        "sha256": "7b0ab3c60970b5aa12efaf1637daaef5c7b5a88579d000a5f8d0f081a319e026",
+        "color": "#a166e8"
+      }
+    },
+    {
+      "index": 20,
+      "light": {
+        "file": "20-light.svg",
+        "sha256": "a032572876ed9c7d5990fc7be67432b7da15efb1dcca7a69f0596006689e686c",
+        "color": "#439951"
+      },
+      "dark": {
+        "file": "20-dark.svg",
+        "sha256": "c66b74e6bd235750bc9df3afcbfbd916ce378e4b3548083f0938403bdd6e68a2",
+        "color": "#66e87b"
+      }
+    },
+    {
+      "index": 21,
+      "light": {
+        "file": "21-light.svg",
+        "sha256": "2b91b04312b8e5af6d121fe55a886f241a429bb9cd7a092eddd1bd820595c400",
+        "color": "#99434e"
+      },
+      "dark": {
+        "file": "21-dark.svg",
+        "sha256": "1fb303596c6b4773cde39639a04b21f8ac26169309e69ad66b532a1d4d0d2fc1",
+        "color": "#e86676"
+      }
+    },
+    {
+      "index": 22,
+      "light": {
+        "file": "22-light.svg",
+        "sha256": "cae5d2e8ab5ad96d63c4ef21d3e7aef5de4a07396b24542e3195c463914c05cc",
+        "color": "#436799"
+      },
+      "dark": {
+        "file": "22-dark.svg",
+        "sha256": "f28ce78db00e620d481fe5c86e87fc60017337492d8c9c5060a640c4a7b503a1",
+        "color": "#669ce8"
+      }
+    },
+    {
+      "index": 23,
+      "light": {
+        "file": "23-light.svg",
+        "sha256": "1843449c72c81eab0fbb5035d65fb39335685a3ba92c53c054d05bf415c59992",
+        "color": "#809943"
+      },
+      "dark": {
+        "file": "23-dark.svg",
+        "sha256": "5bac4eef1ee8e3bd46aff55c10c8713665fb9b811a97425e14aef92f547892ca",
+        "color": "#c2e866"
+      }
+    },
+    {
+      "index": 24,
+      "light": {
+        "file": "24-light.svg",
+        "sha256": "fb7a90ec8c2711c248f9a41243532d9da719860c37477811625b0c38882e70cf",
+        "color": "#984399"
+      },
+      "dark": {
+        "file": "24-dark.svg",
+        "sha256": "fa035c79fb1f8b341164eb620d81b589e4c7c622d150067f73ec88399769bd4b",
+        "color": "#e766e8"
+      }
+    },
+    {
+      "index": 25,
+      "light": {
+        "file": "25-light.svg",
+        "sha256": "44124ca5ab4d6c158977771a62df3ba692c93e30577fc6d1c01d3105d1895e8a",
+        "color": "#43997f"
+      },
+      "dark": {
+        "file": "25-dark.svg",
+        "sha256": "dc477880682576613962040979cc8b29b99ca17f1bab0ee26f3c05c812ab5b6b",
+        "color": "#66e8c1"
+      }
+    },
+    {
+      "index": 26,
+      "light": {
+        "file": "26-light.svg",
+        "sha256": "8736f2d0b4f69bc16a60d52628ff7923baedb251ec1513d91872cb52c857e663",
+        "color": "#996643"
+      },
+      "dark": {
+        "file": "26-dark.svg",
+        "sha256": "2f828ae1b50a71f8d93e4e8c6aaa13d73e4087374004ec65c380e0d291833634",
+        "color": "#e89b66"
+      }
+    },
+    {
+      "index": 27,
+      "light": {
+        "file": "27-light.svg",
+        "sha256": "db86f2c918afec43f2d7608124139141de2bc162552e1b46c0cce05703c61461",
+        "color": "#4d4399"
+      },
+      "dark": {
+        "file": "27-dark.svg",
+        "sha256": "063100040d65ba350fcd735579e48628cc4fb9d4dcf149d6c5571089c8938ebc",
+        "color": "#7566e8"
+      }
+    }
+  ]
+}

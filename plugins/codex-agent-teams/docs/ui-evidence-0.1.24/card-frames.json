@@ -1,0 +1,374 @@
+[
+  [
+    {
+      "depth": "1",
+      "height": "120px",
+      "id": "work:integration-upgrade-022",
+      "leaving": null,
+      "opacity": "1",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, 29.9992)",
+      "zIndex": "5"
+    },
+    {
+      "depth": "2",
+      "height": "120px",
+      "id": "work:client-ui-validation-022",
+      "leaving": null,
+      "opacity": "1",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, 2.99638)",
+      "zIndex": "4"
+    },
+    {
+      "depth": "3",
+      "height": "120px",
+      "id": "work:collaboration-lifecycle-022",
+      "leaving": null,
+      "opacity": "0",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, -124)",
+      "zIndex": "3"
+    },
+    {
+      "depth": "4",
+      "height": "120px",
+      "id": "work:ui-followup-024",
+      "leaving": null,
+      "opacity": "0",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, -124)",
+      "zIndex": "2"
+    },
+    {
+      "depth": "5",
+      "height": "120px",
+      "id": "work:routing-fix-024",
+      "leaving": "true",
+      "opacity": "1",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, -124)",
+      "zIndex": "1"
+    },
+    {
+      "depth": "0",
+      "height": "120px",
+      "id": "work:cards-fix-024",
+      "leaving": null,
+      "opacity": "1",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, 56.9992)",
+      "zIndex": "6"
+    }
+  ],
+  [
+    {
+      "depth": "1",
+      "height": "120px",
+      "id": "work:integration-upgrade-022",
+      "leaving": null,
+      "opacity": "1",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, 30)",
+      "zIndex": "5"
+    },
+    {
+      "depth": "2",
+      "height": "120px",
+      "id": "work:client-ui-validation-022",
+      "leaving": null,
+      "opacity": "1",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, 3)",
+      "zIndex": "4"
+    },
+    {
+      "depth": "3",
+      "height": "120px",
+      "id": "work:collaboration-lifecycle-022",
+      "leaving": null,
+      "opacity": "0",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, -124)",
+      "zIndex": "3"
+    },
+    {
+      "depth": "4",
+      "height": "120px",
+      "id": "work:ui-followup-024",
+      "leaving": null,
+      "opacity": "0",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, -124)",
+      "zIndex": "2"
+    },
+    {
+      "depth": "5",
+      "height": "120px",
+      "id": "work:routing-fix-024",
+      "leaving": "true",
+      "opacity": "1",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, -124)",
+      "zIndex": "1"
+    },
+    {
+      "depth": "0",
+      "height": "120px",
+      "id": "work:cards-fix-024",
+      "leaving": null,
+      "opacity": "1",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, 57)",
+      "zIndex": "6"
+    }
+  ],
+  [
+    {
+      "depth": "1",
+      "height": "120px",
+      "id": "work:integration-upgrade-022",
+      "leaving": null,
+      "opacity": "1",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, 30)",
+      "zIndex": "5"
+    },
+    {
+      "depth": "2",
+      "height": "120px",
+      "id": "work:client-ui-validation-022",
+      "leaving": null,
+      "opacity": "1",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, 3)",
+      "zIndex": "4"
+    },
+    {
+      "depth": "3",
+      "height": "120px",
+      "id": "work:collaboration-lifecycle-022",
+      "leaving": null,
+      "opacity": "0",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, -124)",
+      "zIndex": "3"
+    },
+    {
+      "depth": "4",
+      "height": "120px",
+      "id": "work:ui-followup-024",
+      "leaving": null,
+      "opacity": "0",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, -124)",
+      "zIndex": "2"
+    },
+    {
+      "depth": "5",
+      "height": "120px",
+      "id": "work:routing-fix-024",
+      "leaving": null,
+      "opacity": "0",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, -124)",
+      "zIndex": "1"
+    },
+    {
+      "depth": "0",
+      "height": "120px",
+      "id": "work:cards-fix-024",
+      "leaving": null,
+      "opacity": "1",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, 57)",
+      "zIndex": "6"
+    }
+  ],
+  [
+    {
+      "depth": "1",
+      "height": "120px",
+      "id": "work:integration-upgrade-022",
+      "leaving": null,
+      "opacity": "1",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, 30)",
+      "zIndex": "5"
+    },
+    {
+      "depth": "2",
+      "height": "120px",
+      "id": "work:client-ui-validation-022",
+      "leaving": null,
+      "opacity": "1",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, 3)",
+      "zIndex": "4"
+    },
+    {
+      "depth": "3",
+      "height": "120px",
+      "id": "work:collaboration-lifecycle-022",
+      "leaving": null,
+      "opacity": "0",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, -124)",
+      "zIndex": "3"
+    },
+    {
+      "depth": "4",
+      "height": "120px",
+      "id": "work:ui-followup-024",
+      "leaving": null,
+      "opacity": "0",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, -124)",
+      "zIndex": "2"
+    },
+    {
+      "depth": "5",
+      "height": "120px",
+      "id": "work:routing-fix-024",
+      "leaving": null,
+      "opacity": "0",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, -124)",
+      "zIndex": "1"
+    },
+    {
+      "depth": "0",
+      "height": "120px",
+      "id": "work:cards-fix-024",
+      "leaving": null,
+      "opacity": "1",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, 57)",
+      "zIndex": "6"
+    }
+  ],
+  [
+    {
+      "depth": "1",
+      "height": "120px",
+      "id": "work:integration-upgrade-022",
+      "leaving": null,
+      "opacity": "1",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, 30)",
+      "zIndex": "5"
+    },
+    {
+      "depth": "2",
+      "height": "120px",
+      "id": "work:client-ui-validation-022",
+      "leaving": null,
+      "opacity": "1",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, 3)",
+      "zIndex": "4"
+    },
+    {
+      "depth": "3",
+      "height": "120px",
+      "id": "work:collaboration-lifecycle-022",
+      "leaving": null,
+      "opacity": "0",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, -124)",
+      "zIndex": "3"
+    },
+    {
+      "depth": "4",
+      "height": "120px",
+      "id": "work:ui-followup-024",
+      "leaving": null,
+      "opacity": "0",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, -124)",
+      "zIndex": "2"
+    },
+    {
+      "depth": "5",
+      "height": "120px",
+      "id": "work:routing-fix-024",
+      "leaving": null,
+      "opacity": "0",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, -124)",
+      "zIndex": "1"
+    },
+    {
+      "depth": "0",
+      "height": "120px",
+      "id": "work:cards-fix-024",
+      "leaving": null,
+      "opacity": "1",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, 57)",
+      "zIndex": "6"
+    }
+  ],
+  [
+    {
+      "depth": "1",
+      "height": "120px",
+      "id": "work:integration-upgrade-022",
+      "leaving": null,
+      "opacity": "1",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, 30)",
+      "zIndex": "5"
+    },
+    {
+      "depth": "2",
+      "height": "120px",
+      "id": "work:client-ui-validation-022",
+      "leaving": null,
+      "opacity": "1",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, 3)",
+      "zIndex": "4"
+    },
+    {
+      "depth": "3",
+      "height": "120px",
+      "id": "work:collaboration-lifecycle-022",
+      "leaving": null,
+      "opacity": "0",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, -124)",
+      "zIndex": "3"
+    },
+    {
+      "depth": "4",
+      "height": "120px",
+      "id": "work:ui-followup-024",
+      "leaving": null,
+      "opacity": "0",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, -124)",
+      "zIndex": "2"
+    },
+    {
+      "depth": "5",
+      "height": "120px",
+      "id": "work:routing-fix-024",
+      "leaving": null,
+      "opacity": "0",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, -124)",
+      "zIndex": "1"
+    },
+    {
+      "depth": "0",
+      "height": "120px",
+      "id": "work:cards-fix-024",
+      "leaving": null,
+      "opacity": "1",
+      "padding": "12px",
+      "transform": "matrix(1, 0, 0, 1, 0, 57)",
+      "zIndex": "6"
+    }
+  ]
+]
